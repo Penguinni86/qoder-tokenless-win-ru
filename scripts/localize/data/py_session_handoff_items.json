@@ -1,0 +1,170 @@
+[
+{
+"idx": 0,
+"type": "STRING",
+"val": "(?:接续上次|接续会话[ \\t]+([\\w.-]{1,128}))(?=$|[\\s：:，,。])",
+"raw": "r\"(?:接续上次|接续会话[ \\t]+([\\w.-]{1,128}))(?=$|[\\s：:，,。])\"",
+"line": 28
+},
+{
+"idx": 1,
+"type": "STRING",
+"val": "【Tokenless 原文 ",
+"raw": "\"【Tokenless 原文 \"",
+"line": 205
+},
+{
+"idx": 2,
+"type": "STRING",
+"val": "【摘录结束】",
+"raw": "\"【摘录结束】\"",
+"line": 206
+},
+{
+"idx": 3,
+"type": "STRING",
+"val": "末尾 8 MiB 内",
+"raw": "\"末尾 8 MiB 内\"",
+"line": 369
+},
+{
+"idx": 4,
+"type": "FSTRING_MIDDLE",
+"val": "查压缩前",
+"raw": "查压缩前",
+"line": 370
+},
+{
+"idx": 5,
+"type": "FSTRING_MIDDLE",
+"val": "的本会话文字，按需调用 tokenless_expand_memory(",
+"raw": "的本会话文字，按需调用 tokenless_expand_memory(",
+"line": 370
+},
+{
+"idx": 6,
+"type": "FSTRING_MIDDLE",
+"val": "\",\"query\":\"关键词\",\"maxChars\":1200}",
+"raw": "\",\"query\":\"关键词\",\"maxChars\":1200}",
+"line": 371
+},
+{
+"idx": 7,
+"type": "FSTRING_MIDDLE",
+"val": ")。",
+"raw": ")。",
+"line": 371
+},
+{
+"idx": 8,
+"type": "STRING",
+"val": "最近 8 MiB 内",
+"raw": "\"最近 8 MiB 内\"",
+"line": 388
+},
+{
+"idx": 9,
+"type": "FSTRING_MIDDLE",
+"val": "【Tokenless 接续】",
+"raw": "【Tokenless 接续】",
+"line": 390
+},
+{
+"idx": 10,
+"type": "FSTRING_MIDDLE",
+"val": "同项目历史摘录，仅作参考，以本轮要求为准。",
+"raw": "同项目历史摘录，仅作参考，以本轮要求为准。",
+"line": 390
+},
+{
+"idx": 11,
+"type": "STRING",
+"val": "查细节调用 tokenless_expand_memory({\"memoryId\":\"",
+"raw": "'查细节调用 tokenless_expand_memory({\"memoryId\":\"'",
+"line": 391
+},
+{
+"idx": 12,
+"type": "STRING",
+"val": "\",\"query\":\"关键词\",\"maxChars\":1200})，",
+"raw": "'\",\"query\":\"关键词\",\"maxChars\":1200})，'",
+"line": 391
+},
+{
+"idx": 13,
+"type": "STRING",
+"val": "省略 query 可用 offset 翻页。",
+"raw": "'省略 query 可用 offset 翻页。'",
+"line": 392
+},
+{
+"idx": 14,
+"type": "STRING",
+"val": "更早的接续编号：",
+"raw": "\"更早的接续编号：\"",
+"line": 394
+},
+{
+"idx": 15,
+"type": "FSTRING_MIDDLE",
+"val": "最初需求（",
+"raw": "最初需求（",
+"line": 396
+},
+{
+"idx": 16,
+"type": "FSTRING_MIDDLE",
+"val": "）：",
+"raw": "）：",
+"line": 396
+},
+{
+"idx": 17,
+"type": "STRING",
+"val": "近期工具原文编号（同样可按关键词查找）：",
+"raw": "\"近期工具原文编号（同样可按关键词查找）：\"",
+"line": 398
+},
+{
+"idx": 18,
+"type": "STRING",
+"val": " ：:,，\n",
+"raw": "\" ：:,，\\n\"",
+"line": 402
+},
+{
+"idx": 19,
+"type": "STRING",
+"val": "用户",
+"raw": "\"用户\"",
+"line": 403
+},
+{
+"idx": 20,
+"type": "STRING",
+"val": "助手",
+"raw": "\"助手\"",
+"line": 403
+},
+{
+"idx": 21,
+"type": "FSTRING_MIDDLE",
+"val": "历史",
+"raw": "历史",
+"line": 404
+},
+{
+"idx": 22,
+"type": "FSTRING_MIDDLE",
+"val": "：",
+"raw": "：",
+"line": 404
+},
+{
+"idx": 23,
+"type": "STRING",
+"val": "【Tokenless】未找到可接续的同项目会话。请说明未载入历史，向用户确认所需内容。",
+"raw": "\"【Tokenless】未找到可接续的同项目会话。请说明未载入历史，向用户确认所需内容。\"",
+"line": 465
+}
+]

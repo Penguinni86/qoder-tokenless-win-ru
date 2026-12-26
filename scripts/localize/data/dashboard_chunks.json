@@ -1,0 +1,2517 @@
+[
+ {
+  "idx": 0,
+  "count": 1,
+  "raw": "未知"
+ },
+ {
+  "idx": 1,
+  "count": 1,
+  "raw": "今天"
+ },
+ {
+  "idx": 2,
+  "count": 1,
+  "raw": "近 7 天"
+ },
+ {
+  "idx": 3,
+  "count": 1,
+  "raw": "安装以来"
+ },
+ {
+  "idx": 4,
+  "count": 1,
+  "raw": "统计范围：全部可读历史（未经过 0.0.7 起点迁移）"
+ },
+ {
+  "idx": 5,
+  "count": 1,
+  "raw": "统计起点未读取"
+ },
+ {
+  "idx": 6,
+  "count": 1,
+  "raw": "Qoder 安装记录"
+ },
+ {
+  "idx": 7,
+  "count": 1,
+  "raw": "插件文件创建时间"
+ },
+ {
+  "idx": 8,
+  "count": 1,
+  "raw": "统计起点："
+ },
+ {
+  "idx": 9,
+  "count": 1,
+  "raw": "（0.0.7 · "
+ },
+ {
+  "idx": 10,
+  "count": 1,
+  "raw": "）"
+ },
+ {
+  "idx": 11,
+  "count": 1,
+  "raw": "Credits 预估"
+ },
+ {
+  "idx": 12,
+  "count": 1,
+  "raw": "仅已知部分"
+ },
+ {
+  "idx": 13,
+  "count": 1,
+  "raw": "逐笔可核对"
+ },
+ {
+  "idx": 14,
+  "count": 1,
+  "raw": "Tokens 参考"
+ },
+ {
+  "idx": 15,
+  "count": 1,
+  "raw": "Tokens 预估"
+ },
+ {
+  "idx": 16,
+  "count": 1,
+  "raw": "Tokens 补估"
+ },
+ {
+  "idx": 17,
+  "count": 2,
+  "raw": "免计费"
+ },
+ {
+  "idx": 18,
+  "count": 1,
+  "raw": "实扣为零"
+ },
+ {
+  "idx": 19,
+  "count": 1,
+  "raw": "无可归因节省"
+ },
+ {
+  "idx": 20,
+  "count": 2,
+  "raw": "暂无用量"
+ },
+ {
+  "idx": 21,
+  "count": 1,
+  "raw": "记录不全"
+ },
+ {
+  "idx": 22,
+  "count": 2,
+  "raw": "缺少可比分母"
+ },
+ {
+  "idx": 23,
+  "count": 1,
+  "raw": "无法分摊到时段"
+ },
+ {
+  "idx": 24,
+  "count": 1,
+  "raw": "待补充记录"
+ },
+ {
+  "idx": 25,
+  "count": 1,
+  "raw": "预估"
+ },
+ {
+  "idx": 26,
+  "count": 1,
+  "raw": "待核算 · "
+ },
+ {
+  "idx": 27,
+  "count": 1,
+  "raw": "无可比请求"
+ },
+ {
+  "idx": 28,
+  "count": 3,
+  "raw": "未上报"
+ },
+ {
+  "idx": 29,
+  "count": 1,
+  "raw": "<span class=\"session-rate\" aria-label=\"节省比例 "
+ },
+ {
+  "idx": 30,
+  "count": 3,
+  "raw": "输出压缩"
+ },
+ {
+  "idx": 31,
+  "count": 1,
+  "raw": "结构紧凑化"
+ },
+ {
+  "idx": 32,
+  "count": 1,
+  "raw": "Schema 精简"
+ },
+ {
+  "idx": 33,
+  "count": 2,
+  "raw": "命令改写"
+ },
+ {
+  "idx": 34,
+  "count": 1,
+  "raw": "节省概览"
+ },
+ {
+  "idx": 35,
+  "count": 2,
+  "raw": "可逆脱敏"
+ },
+ {
+  "idx": 36,
+  "count": 2,
+  "raw": "本地缓存"
+ },
+ {
+  "idx": 37,
+  "count": 1,
+  "raw": "上下文"
+ },
+ {
+  "idx": 38,
+  "count": 1,
+  "raw": "配置"
+ },
+ {
+  "idx": 39,
+  "count": 2,
+  "raw": "看板已关闭"
+ },
+ {
+  "idx": 40,
+  "count": 1,
+  "raw": "等待 Qoder 响应超时，请刷新核对当前状态。"
+ },
+ {
+  "idx": 41,
+  "count": 1,
+  "raw": "Qoder 未返回数据"
+ },
+ {
+  "idx": 42,
+  "count": 1,
+  "raw": "Qoder 请求失败"
+ },
+ {
+  "idx": 43,
+  "count": 1,
+  "raw": "调用已取消"
+ },
+ {
+  "idx": 44,
+  "count": 1,
+  "raw": "未保存"
+ },
+ {
+  "idx": 45,
+  "count": 3,
+  "raw": "正常"
+ },
+ {
+  "idx": 46,
+  "count": 1,
+  "raw": "需检查"
+ },
+ {
+  "idx": 47,
+  "count": 2,
+  "raw": "异常"
+ },
+ {
+  "idx": 48,
+  "count": 1,
+  "raw": "待检查"
+ },
+ {
+  "idx": 49,
+  "count": 2,
+  "raw": "运行状态与诊断"
+ },
+ {
+  "idx": 50,
+  "count": 1,
+  "raw": "自动同步暂停"
+ },
+ {
+  "idx": 51,
+  "count": 1,
+  "raw": "同步于 "
+ },
+ {
+  "idx": 52,
+  "count": 1,
+  "raw": "上次同步 "
+ },
+ {
+  "idx": 53,
+  "count": 1,
+  "raw": " · 每 15 秒更新"
+ },
+ {
+  "idx": 54,
+  "count": 1,
+  "raw": "用量读取失败，请刷新重试。"
+ },
+ {
+  "idx": 55,
+  "count": 1,
+  "raw": "读取失败"
+ },
+ {
+  "idx": 56,
+  "count": 1,
+  "raw": "<button class=\"outline\" data-act=\"refresh\">重试</button>"
+ },
+ {
+  "idx": 57,
+  "count": 1,
+  "raw": "按请求分别计算官方与外接 BYOK 的节省。缺少逐笔依据时仅在同一会话、同渠道、同模型下补估。"
+ },
+ {
+  "idx": 58,
+  "count": 1,
+  "raw": "预估原消耗 = 已记录消耗 + 预估节省。预估节省比例 = 预估节省 ÷ 预估原消耗。"
+ },
+ {
+  "idx": 59,
+  "count": 1,
+  "raw": "用量 = 实报（含未拆分）+ 缺项补估。「约」表示含估算：输入优先用窗口占用，其余按本机可见正文分词；不含不可见前缀。— 表示没有依据，0 表示明确上报为零。真实回执到达后自动替换对应估算，不重复累计。"
+ },
+ {
+  "idx": 60,
+  "count": 1,
+  "raw": "假设输出相同，逐笔反推压缩前的输入。每次复用历史都计入差额，并扣除能匹配的回查，直到会话压缩或切换分支。预估节省比例 = 预估净减少 ÷ 预估原请求总量。暂无关联优化时按已识别节省 0% 展示。单次补算与费用见综合预估。"
+ },
+ {
+  "idx": 61,
+  "count": 1,
+  "raw": "缩减率 = 工具文本减少量 ÷ 优化前文本量，仅包含有优化记录的工具输出。用最终摘要替换中间结果，同一调用只计一次。"
+ },
+ {
+  "idx": 62,
+  "count": 1,
+  "raw": "回查按返回时间记录，仅扣除能匹配的正文。同一会话的自动整理不另计节省和回查。"
+ },
+ {
+  "idx": 63,
+  "count": 3,
+  "raw": "约 "
+ },
+ {
+  "idx": 64,
+  "count": 2,
+  "raw": "未拆分"
+ },
+ {
+  "idx": 65,
+  "count": 1,
+  "raw": "实报 "
+ },
+ {
+  "idx": 66,
+  "count": 1,
+  "raw": "窗口 "
+ },
+ {
+  "idx": 67,
+  "count": 1,
+  "raw": "离线 "
+ },
+ {
+  "idx": 68,
+  "count": 1,
+  "raw": "未拆分 "
+ },
+ {
+  "idx": 69,
+  "count": 1,
+  "raw": "部分缺失"
+ },
+ {
+  "idx": 70,
+  "count": 1,
+  "raw": "无可估正文"
+ },
+ {
+  "idx": 71,
+  "count": 1,
+  "raw": "实报"
+ },
+ {
+  "idx": 72,
+  "count": 1,
+  "raw": "0.0% · 暂无优化"
+ },
+ {
+  "idx": 73,
+  "count": 1,
+  "raw": " 次请求"
+ },
+ {
+  "idx": 74,
+  "count": 1,
+  "raw": "暂无请求记录"
+ },
+ {
+  "idx": 75,
+  "count": 1,
+  "raw": " 次无实报"
+ },
+ {
+  "idx": 76,
+  "count": 1,
+  "raw": " 次无法估算"
+ },
+ {
+  "idx": 77,
+  "count": 1,
+  "raw": " 个会话记录不全"
+ },
+ {
+  "idx": 78,
+  "count": 1,
+  "raw": "用量 "
+ },
+ {
+  "idx": 79,
+  "count": 1,
+  "raw": " Tokens · 输入 / 输出 "
+ },
+ {
+  "idx": 80,
+  "count": 1,
+  "raw": "输入"
+ },
+ {
+  "idx": 81,
+  "count": 1,
+  "raw": "输出"
+ },
+ {
+  "idx": 82,
+  "count": 1,
+  "raw": "总量"
+ },
+ {
+  "idx": 83,
+  "count": 1,
+  "raw": "可追溯到优化的请求 "
+ },
+ {
+  "idx": 84,
+  "count": 1,
+  "raw": "暂无可追溯的请求"
+ },
+ {
+  "idx": 85,
+  "count": 1,
+  "raw": "BYOK 实报命中 "
+ },
+ {
+  "idx": 86,
+  "count": 1,
+  "raw": "输入与输出按请求去重"
+ },
+ {
+  "idx": 87,
+  "count": 1,
+  "raw": "预估净增加"
+ },
+ {
+  "idx": 88,
+  "count": 1,
+  "raw": "预估净减少"
+ },
+ {
+  "idx": 89,
+  "count": 1,
+  "raw": "0.0% · 无关联优化"
+ },
+ {
+  "idx": 90,
+  "count": 1,
+  "raw": " Tokens · 预估节省比例 "
+ },
+ {
+  "idx": 91,
+  "count": 1,
+  "raw": "<div class=\"request-comparison\">\n    <div>预估原请求总量 → 当前用量<b>"
+ },
+ {
+  "idx": 92,
+  "count": 1,
+  "raw": "</b></div>\n    <div>预估节省比例<b class=\""
+ },
+ {
+  "idx": 93,
+  "count": 1,
+  "raw": "工具回查 "
+ },
+ {
+  "idx": 94,
+  "count": 1,
+  "raw": " · 工具文本"
+ },
+ {
+  "idx": 95,
+  "count": 2,
+  "raw": "净增加"
+ },
+ {
+  "idx": 96,
+  "count": 2,
+  "raw": "净减少"
+ },
+ {
+  "idx": 97,
+  "count": 1,
+  "raw": "跨会话回查 "
+ },
+ {
+  "idx": 98,
+  "count": 1,
+  "raw": "暂无回查统计"
+ },
+ {
+  "idx": 99,
+  "count": 1,
+  "raw": "有 "
+ },
+ {
+  "idx": 100,
+  "count": 1,
+  "raw": " Tokens 的变动缺少可靠价格，未折算为 Credits。"
+ },
+ {
+  "idx": 101,
+  "count": 1,
+  "raw": "按请求估算 "
+ },
+ {
+  "idx": 102,
+  "count": 1,
+  "raw": " 笔"
+ },
+ {
+  "idx": 103,
+  "count": 1,
+  "raw": "按可见正文估算"
+ },
+ {
+  "idx": 104,
+  "count": 1,
+  "raw": "逐笔与补估合计"
+ },
+ {
+  "idx": 105,
+  "count": 1,
+  "raw": "按同渠道会话均价估算"
+ },
+ {
+  "idx": 106,
+  "count": 1,
+  "raw": " · 仅已知部分"
+ },
+ {
+  "idx": 107,
+  "count": 1,
+  "raw": "净变化为零"
+ },
+ {
+  "idx": 108,
+  "count": 1,
+  "raw": "缺少匹配价格"
+ },
+ {
+  "idx": 109,
+  "count": 1,
+  "raw": "已记录 · Credits"
+ },
+ {
+  "idx": 110,
+  "count": 2,
+  "raw": " 次请求 · "
+ },
+ {
+  "idx": 111,
+  "count": 1,
+  "raw": " 次有扣费回执</span>"
+ },
+ {
+  "idx": 112,
+  "count": 1,
+  "raw": "已知部分 · 预估原消耗"
+ },
+ {
+  "idx": 113,
+  "count": 2,
+  "raw": "预估原消耗"
+ },
+ {
+  "idx": 114,
+  "count": 1,
+  "raw": " 个用量会话</span>"
+ },
+ {
+  "idx": 115,
+  "count": 2,
+  "raw": "预估节省"
+ },
+ {
+  "idx": 116,
+  "count": 1,
+  "raw": " · 节省比例"
+ },
+ {
+  "idx": 117,
+  "count": 3,
+  "raw": "统计口径与累计明细"
+ },
+ {
+  "idx": 118,
+  "count": 1,
+  "raw": "暂无优化记录"
+ },
+ {
+  "idx": 119,
+  "count": 1,
+  "raw": "用量 · Tokens"
+ },
+ {
+  "idx": 120,
+  "count": 1,
+  "raw": "请求输入"
+ },
+ {
+  "idx": 121,
+  "count": 1,
+  "raw": "请求输出"
+ },
+ {
+  "idx": 122,
+  "count": 1,
+  "raw": "工具文本预估减少"
+ },
+ {
+  "idx": 123,
+  "count": 1,
+  "raw": "预计避免压缩 "
+ },
+ {
+  "idx": 124,
+  "count": 4,
+  "raw": " 次"
+ },
+ {
+  "idx": 125,
+  "count": 1,
+  "raw": "暂无可用的自动压缩对照"
+ },
+ {
+  "idx": 126,
+  "count": 1,
+  "raw": "Qoder 官方（含未标记）"
+ },
+ {
+  "idx": 127,
+  "count": 1,
+  "raw": "外接 BYOK"
+ },
+ {
+  "idx": 128,
+  "count": 1,
+  "raw": "未分配"
+ },
+ {
+  "idx": 129,
+  "count": 1,
+  "raw": " · 请求 / 当前用量"
+ },
+ {
+  "idx": 130,
+  "count": 1,
+  "raw": " · 实报 / 补估 Tokens"
+ },
+ {
+  "idx": 131,
+  "count": 1,
+  "raw": " · 净减少 Tokens"
+ },
+ {
+  "idx": 132,
+  "count": 1,
+  "raw": " · 实扣 / 预估节省 Credits"
+ },
+ {
+  "idx": 133,
+  "count": 1,
+  "raw": " · 预估原消耗 / 节省比例"
+ },
+ {
+  "idx": 134,
+  "count": 1,
+  "raw": "综合预估"
+ },
+ {
+  "idx": 135,
+  "count": 1,
+  "raw": "（Tokens）"
+ },
+ {
+  "idx": 136,
+  "count": 1,
+  "raw": "本期用量 / 综合节省比例"
+ },
+ {
+  "idx": 137,
+  "count": 1,
+  "raw": "综合预估原总量"
+ },
+ {
+  "idx": 138,
+  "count": 1,
+  "raw": "实扣 / 预估节省 Credits"
+ },
+ {
+  "idx": 139,
+  "count": 1,
+  "raw": "本期预估原消耗 / 节省比例"
+ },
+ {
+  "idx": 140,
+  "count": 1,
+  "raw": "仅已知部分 · 预估原消耗 / 节省率"
+ },
+ {
+  "idx": 141,
+  "count": 1,
+  "raw": "计费回执覆盖率 / 缺失回执"
+ },
+ {
+  "idx": 142,
+  "count": 1,
+  "raw": "逐笔可核对 · 实扣 / 预估节省"
+ },
+ {
+  "idx": 143,
+  "count": 1,
+  "raw": "逐笔可核对 · 节省率"
+ },
+ {
+  "idx": 144,
+  "count": 1,
+  "raw": "实扣覆盖率 / 未纳入逐笔的实扣"
+ },
+ {
+  "idx": 145,
+  "count": 1,
+  "raw": "累计净减少 Tokens / 节省 Credits"
+ },
+ {
+  "idx": 146,
+  "count": 1,
+  "raw": "累计预估原消耗 / 节省比例"
+ },
+ {
+  "idx": 147,
+  "count": 1,
+  "raw": "可归因请求 / 总请求"
+ },
+ {
+  "idx": 148,
+  "count": 1,
+  "raw": "仅按正文确认的接续（未计价）"
+ },
+ {
+  "idx": 149,
+  "count": 1,
+  "raw": "补估或缺项请求 / 其中无实报输入与窗口依据"
+ },
+ {
+  "idx": 150,
+  "count": 1,
+  "raw": "接续次数 / 来源不完整"
+ },
+ {
+  "idx": 151,
+  "count": 1,
+  "raw": "接续来源：对话 / 工具 / 附加文字"
+ },
+ {
+  "idx": 152,
+  "count": 1,
+  "raw": "接续卡成本（已扣）"
+ },
+ {
+  "idx": 153,
+  "count": 1,
+  "raw": "逐笔累计：接续差额 / 工具缩减"
+ },
+ {
+  "idx": 154,
+  "count": 1,
+  "raw": "逐笔扣除：回查 / Hook 提示"
+ },
+ {
+  "idx": 155,
+  "count": 1,
+  "raw": "自动压缩样本 / 可对照请求"
+ },
+ {
+  "idx": 156,
+  "count": 1,
+  "raw": "预计避免自动压缩"
+ },
+ {
+  "idx": 157,
+  "count": 1,
+  "raw": "避免的压缩输入 / 摘要输出"
+ },
+ {
+  "idx": 158,
+  "count": 1,
+  "raw": "扣除：原会话压缩后本会少发的历史"
+ },
+ {
+  "idx": 159,
+  "count": 1,
+  "raw": "不模拟自动压缩时的净差额"
+ },
+ {
+  "idx": 160,
+  "count": 1,
+  "raw": "单次补算：工具 / 接续 / 扣回查"
+ },
+ {
+  "idx": 161,
+  "count": 1,
+  "raw": "单次补算净额 / 涉及会话"
+ },
+ {
+  "idx": 162,
+  "count": 1,
+  "raw": "BYOK 缓存命中 / 有记录的输入 · 命中率"
+ },
+ {
+  "idx": 163,
+  "count": 1,
+  "raw": "BYOK 未命中 / 已报写入"
+ },
+ {
+  "idx": 164,
+  "count": 1,
+  "raw": "BYOK 可能重建的前缀上限"
+ },
+ {
+  "idx": 165,
+  "count": 1,
+  "raw": "BYOK 加权单位：低值 / 高值"
+ },
+ {
+  "idx": 166,
+  "count": 1,
+  "raw": "BYOK 加权 Credits：低值 / 高值"
+ },
+ {
+  "idx": 167,
+  "count": 1,
+  "raw": "BYOK 接续预计回本请求数"
+ },
+ {
+  "idx": 168,
+  "count": 1,
+  "raw": "逐笔 / 会话均价 / 可见正文 Credits"
+ },
+ {
+  "idx": 169,
+  "count": 1,
+  "raw": "有价 / 依据不足 / 免费请求"
+ },
+ {
+  "idx": 170,
+  "count": 1,
+  "raw": "未定价净额 / 绝对量（Tokens）"
+ },
+ {
+  "idx": 171,
+  "count": 1,
+  "raw": "缺失或不完整的会话记录"
+ },
+ {
+  "idx": 172,
+  "count": 1,
+  "raw": "全部实扣节省率 = 综合预估节省 ÷（全部实扣 + 综合预估节省）。逐笔节省率仅看能对应到优化和有效用量的计费请求，不含单次补估。覆盖率按实扣金额计算。"
+ },
+ {
+  "idx": 173,
+  "count": 1,
+  "raw": "接续卡、回查和提示已扣。缺少请求关联时按可核实的文本差额补算一次。综合预估与原有逐笔对照不能相加。负数表示消耗增加。"
+ },
+ {
+  "idx": 174,
+  "count": 1,
+  "raw": "自动压缩采用该请求之前同渠道、同模型、同窗口的已确认样本，扣除原会话压缩后本会少发的历史。缺少样本时不加这项。"
+ },
+ {
+  "idx": 175,
+  "count": 1,
+  "raw": "官方和未标记请求按实扣与处理量估算。— 表示依据不足，未上报价格的部分只列 Tokens。"
+ },
+ {
+  "idx": 176,
+  "count": 1,
+  "raw": "仅外接 BYOK 有效缓存记录加权：普通输入和写入 1、命中 0.1、输出 4。权重不是服务商报价；回查和提示的折扣不超过实际命中量；低值另扣可能重建的上限。"
+ },
+ {
+  "idx": 177,
+  "count": 2,
+  "raw": "含 "
+ },
+ {
+  "idx": 178,
+  "count": 1,
+  "raw": " 个会话的单次补算"
+ },
+ {
+  "idx": 179,
+  "count": 1,
+  "raw": " 次仅正文接续"
+ },
+ {
+  "idx": 180,
+  "count": 1,
+  "raw": "关联 "
+ },
+ {
+  "idx": 181,
+  "count": 1,
+  "raw": " 笔请求"
+ },
+ {
+  "idx": 182,
+  "count": 1,
+  "raw": "<div class=\"econ-bar\"><div><span>综合预估 · "
+ },
+ {
+  "idx": 183,
+  "count": 1,
+  "raw": " Tokens</strong><small>节省比例 "
+ },
+ {
+  "idx": 184,
+  "count": 1,
+  "raw": "部分可定价 · "
+ },
+ {
+  "idx": 185,
+  "count": 1,
+  "raw": "节省 Credits</span><strong>"
+ },
+ {
+  "idx": 186,
+  "count": 1,
+  "raw": "</strong></div>\n    <button type=\"button\" class=\"outline\" data-act=\"accounting\">查看综合明细</button></div>"
+ },
+ {
+  "idx": 187,
+  "count": 1,
+  "raw": "<h3>主动上下文优化 · 综合预估</h3><table class=\"request-table econ-table\"><tbody>"
+ },
+ {
+  "idx": 188,
+  "count": 1,
+  "raw": "Credits 用量与预估节省"
+ },
+ {
+  "idx": 189,
+  "count": 1,
+  "raw": "请求用量、预估节省与工具文本缩减"
+ },
+ {
+  "idx": 190,
+  "count": 1,
+  "raw": "预估节省已扣除能匹配的回查"
+ },
+ {
+  "idx": 191,
+  "count": 1,
+  "raw": "工具缩减率只计算已优化的工具文本"
+ },
+ {
+  "idx": 192,
+  "count": 1,
+  "raw": "</span><span>预估 · "
+ },
+ {
+  "idx": 193,
+  "count": 1,
+  "raw": "改写后压缩"
+ },
+ {
+  "idx": 194,
+  "count": 1,
+  "raw": "上下文折叠"
+ },
+ {
+  "idx": 195,
+  "count": 1,
+  "raw": "<div class=\"sources\"><h2>工具文本缩减来源 · 估算</h2><div class=\"source-body\">\n    <div class=\"donut\" style=\"--first:"
+ },
+ {
+  "idx": 196,
+  "count": 1,
+  "raw": "</strong>缩减率</span>\n    </div><div class=\"legend\">"
+ },
+ {
+  "idx": 197,
+  "count": 1,
+  "raw": "占比按各阶段减少量计算，含折叠。"
+ },
+ {
+  "idx": 198,
+  "count": 1,
+  "raw": "负数代表文本增加，占比只计算减少量。"
+ },
+ {
+  "idx": 199,
+  "count": 1,
+  "raw": " · 请求用量</h3>\n    <table class=\"request-table\"><thead><tr><th scope=\"col\">Tokens</th><th scope=\"col\">预估原用量</th><th scope=\"col\">当前用量</th></tr></thead>\n    <tbody>"
+ },
+ {
+  "idx": 200,
+  "count": 6,
+  "raw": "。"
+ },
+ {
+  "idx": 201,
+  "count": 1,
+  "raw": "</p>\n    <h3>本期回查估算</h3><p>"
+ },
+ {
+  "idx": 202,
+  "count": 1,
+  "raw": "Credits 统计口径"
+ },
+ {
+  "idx": 203,
+  "count": 1,
+  "raw": "<p>按本地会话中的计费请求去重汇总，采用 Qoder 记录的折后 Credits。各会话分别计算。缺少价格时标明「Tokens 参考」，不作为费用比例。</p>\n      <h3>安装以来 · 节省比例 "
+ },
+ {
+  "idx": 204,
+  "count": 1,
+  "raw": "已记录消耗"
+ },
+ {
+  "idx": 205,
+  "count": 1,
+  "raw": "已知部分原消耗"
+ },
+ {
+  "idx": 206,
+  "count": 1,
+  "raw": " · 数据覆盖</h3>\n      <div class=\"line\">Token 数采用估算的计费请求<b>"
+ },
+ {
+  "idx": 207,
+  "count": 1,
+  "raw": "</b></div>\n      <div class=\"line\">免计费请求<b>"
+ },
+ {
+  "idx": 208,
+  "count": 1,
+  "raw": "</b></div>\n      <div class=\"line\">计费字段不全的请求<b>"
+ },
+ {
+  "idx": 209,
+  "count": 1,
+  "raw": "</b></div>\n      <div class=\"line\">缺失或只读到部分记录的会话<b>"
+ },
+ {
+  "idx": 210,
+  "count": 1,
+  "raw": "</b></div>\n      <div class=\"line\">跨会话接续预估净减少<b>"
+ },
+ {
+  "idx": 211,
+  "count": 1,
+  "raw": " · 工具文本估算 · "
+ },
+ {
+  "idx": 212,
+  "count": 2,
+  "raw": "优化前"
+ },
+ {
+  "idx": 213,
+  "count": 2,
+  "raw": "优化后"
+ },
+ {
+  "idx": 214,
+  "count": 1,
+  "raw": "减少"
+ },
+ {
+  "idx": 215,
+  "count": 1,
+  "raw": "<p>趋势和会话列表只统计工具压缩。顶部的工具文本减少量还包含折叠。</p>\n    <p>CCR 使用内核的中日韩字符与其他文本估算规则，普通折叠约 4 个字符计 1 Token。折叠页按块独立估算。实际用量受模型分词、历史消息和后续取回影响。</p>"
+ },
+ {
+  "idx": 216,
+  "count": 1,
+  "raw": " · 预估减少 "
+ },
+ {
+  "idx": 217,
+  "count": 1,
+  "raw": " · 节省比例 "
+ },
+ {
+  "idx": 218,
+  "count": 1,
+  "raw": " · 优化后 "
+ },
+ {
+  "idx": 219,
+  "count": 1,
+  "raw": " 次调用"
+ },
+ {
+  "idx": 220,
+  "count": 1,
+  "raw": "<div class=\"trend\"><div class=\"toolbar\"><h2>工具压缩趋势 · 估算</h2>\n    <span class=\"key\"><i class=\"swatch teal\"></i>减少<i class=\"swatch silver\"></i>压缩后</span></div>\n    "
+ },
+ {
+  "idx": 221,
+  "count": 1,
+  "raw": "当前区间暂无工具调用"
+ },
+ {
+  "idx": 222,
+  "count": 1,
+  "raw": "\n    <small class=\"meta\">趋势和会话明细只含压缩。点击柱形筛选下方会话。</small>\n  </div>"
+ },
+ {
+  "idx": 223,
+  "count": 1,
+  "raw": "上一页"
+ },
+ {
+  "idx": 224,
+  "count": 1,
+  "raw": "下一页"
+ },
+ {
+  "idx": 225,
+  "count": 1,
+  "raw": "在 Qoder 打开会话"
+ },
+ {
+  "idx": 226,
+  "count": 1,
+  "raw": "没有匹配的会话"
+ },
+ {
+  "idx": 227,
+  "count": 1,
+  "raw": "<button class=\"outline\" data-act=\"reset\">清除筛选</button>"
+ },
+ {
+  "idx": 228,
+  "count": 1,
+  "raw": "当前区间没有会话"
+ },
+ {
+  "idx": 229,
+  "count": 1,
+  "raw": "<button class=\"outline\" data-window=\"all\">查看安装以来</button>"
+ },
+ {
+  "idx": 230,
+  "count": 1,
+  "raw": "首次记录工具压缩后，会话会显示在这里。"
+ },
+ {
+  "idx": 231,
+  "count": 1,
+  "raw": "<button class=\"outline\" data-act=\"diagnose\">检查 Hook</button>"
+ },
+ {
+  "idx": 232,
+  "count": 1,
+  "raw": "<p class=\"warn\">会话较多，标题匹配仅覆盖部分会话。</p>"
+ },
+ {
+  "idx": 233,
+  "count": 1,
+  "raw": "\n    <div class=\"session grid-head\"><span>会话 / 项目 · "
+ },
+ {
+  "idx": 234,
+  "count": 1,
+  "raw": "</span><span>工具调用</span><span>压缩前</span><span>压缩后</span><span>预估减少</span><span>缩减率</span></div>\n    "
+ },
+ {
+  "idx": 235,
+  "count": 2,
+  "raw": "无会话标识"
+ },
+ {
+  "idx": 236,
+  "count": 1,
+  "raw": " 次请求 · 节省比例 "
+ },
+ {
+  "idx": 237,
+  "count": 1,
+  "raw": "暂无计费数据。完成一轮对话后刷新，查看支持 Credits 的会话。"
+ },
+ {
+  "idx": 238,
+  "count": 1,
+  "raw": "当前区间只有免计费请求"
+ },
+ {
+  "idx": 239,
+  "count": 1,
+  "raw": " 次有扣费回执</small></span>\n      <span>"
+ },
+ {
+  "idx": 240,
+  "count": 1,
+  "raw": "<div class=\"charts\"><div class=\"trend\"><div class=\"toolbar\"><h2>消耗趋势</h2><span class=\"key\"><i class=\"swatch teal\"></i>实际 Credits</span></div>"
+ },
+ {
+  "idx": 241,
+  "count": 1,
+  "raw": "</div>\n    <div class=\"sources credit-scope\"><h2>统计范围</h2>\n      <div class=\"line\">安装以来消耗<b>"
+ },
+ {
+  "idx": 242,
+  "count": 1,
+  "raw": " Credits</b></div>\n      <div class=\"line\">计费请求中使用预估 Tokens<b>"
+ },
+ {
+  "idx": 243,
+  "count": 1,
+  "raw": "</b></div>\n      <div class=\"line\">请求用量<b>"
+ },
+ {
+  "idx": 244,
+  "count": 1,
+  "raw": " Tokens</b></div>\n      <div class=\"line\">免计费请求<b>"
+ },
+ {
+  "idx": 245,
+  "count": 1,
+  "raw": "</b></div>\n      <div class=\"line\">计费回执覆盖率<b>"
+ },
+ {
+  "idx": 246,
+  "count": 1,
+  "raw": "<small class=\"warn\">节省比例 "
+ },
+ {
+  "idx": 247,
+  "count": 1,
+  "raw": "。未上报的扣费不按零计。</small>"
+ },
+ {
+  "idx": 248,
+  "count": 1,
+  "raw": "\n      <div class=\"line\">逐笔可核对的节省率<b>"
+ },
+ {
+  "idx": 249,
+  "count": 1,
+  "raw": "</b></div>\n      <div class=\"line\">实扣覆盖率<b>"
+ },
+ {
+  "idx": 250,
+  "count": 1,
+  "raw": "</b></div>\n      <div class=\"line\">未纳入逐笔的实扣<b>"
+ },
+ {
+  "idx": 251,
+  "count": 1,
+  "raw": "<small class=\"warn\">仅汇总可读记录，"
+ },
+ {
+  "idx": 252,
+  "count": 1,
+  "raw": " 个会话记录不全，"
+ },
+ {
+  "idx": 253,
+  "count": 1,
+  "raw": " 次请求缺少计费字段。</small>"
+ },
+ {
+  "idx": 254,
+  "count": 1,
+  "raw": "查看估算依据</button></div></div>\n    <div class=\"toolbar records-head\"><h2>会话消耗 · Credits</h2>"
+ },
+ {
+  "idx": 255,
+  "count": 2,
+  "raw": "导出 Markdown 报告"
+ },
+ {
+  "idx": 256,
+  "count": 1,
+  "raw": "<div class=\"credit-row grid-head\"><span>会话 / 最近请求</span><span>实际消耗</span><span>预估原消耗</span><span>预估节省</span><span>节省比例</span><div></div></div>"
+ },
+ {
+  "idx": 257,
+  "count": 1,
+  "raw": " 次请求</small></span>\n      <span class=\"token-amount\">"
+ },
+ {
+  "idx": 258,
+  "count": 1,
+  "raw": "</small></span>\n      <span class=\"token-split\"><span class=\"split-label\">输入 / 输出　</span>"
+ },
+ {
+  "idx": 259,
+  "count": 1,
+  "raw": "<h2 class=\"records-head\">会话消耗 · Tokens</h2>\n    <small class=\"usage-key\">约 = 含补估 · — = 无数据 · 未拆分 = 只有总量。Tokens 节省不代表实际扣费。</small>\n    <div class=\"credit-row token-row grid-head\"><span>会话 / 最近请求</span><span>用量</span><span>输入 / 输出</span><span>预估节省</span><span>节省比例</span><div></div></div>"
+ },
+ {
+  "idx": 260,
+  "count": 1,
+  "raw": "\n    <div class=\"toolbar records-head\"><h2>会话明细 · 工具压缩估算</h2>\n    "
+ },
+ {
+  "idx": 261,
+  "count": 1,
+  "raw": "搜索会话、项目或分支"
+ },
+ {
+  "idx": 262,
+  "count": 1,
+  "raw": "\n      <select id=\"sort\" aria-label=\"会话排序\">"
+ },
+ {
+  "idx": 263,
+  "count": 1,
+  "raw": "最近活跃"
+ },
+ {
+  "idx": 264,
+  "count": 1,
+  "raw": "减少最多"
+ },
+ {
+  "idx": 265,
+  "count": 2,
+  "raw": "读取中…"
+ },
+ {
+  "idx": 266,
+  "count": 1,
+  "raw": "没有更多记录"
+ },
+ {
+  "idx": 267,
+  "count": 1,
+  "raw": "加载更多</button>"
+ },
+ {
+  "idx": 268,
+  "count": 1,
+  "raw": " · 约 "
+ },
+ {
+  "idx": 269,
+  "count": 2,
+  "raw": "（节选）"
+ },
+ {
+  "idx": 270,
+  "count": 1,
+  "raw": "原文已清理"
+ },
+ {
+  "idx": 271,
+  "count": 1,
+  "raw": "压缩调用"
+ },
+ {
+  "idx": 272,
+  "count": 1,
+  "raw": "压缩前 · 估算 Tokens"
+ },
+ {
+  "idx": 273,
+  "count": 1,
+  "raw": "压缩后 · 估算 Tokens"
+ },
+ {
+  "idx": 274,
+  "count": 1,
+  "raw": "节省空间"
+ },
+ {
+  "idx": 275,
+  "count": 1,
+  "raw": "工具输出"
+ },
+ {
+  "idx": 276,
+  "count": 1,
+  "raw": "</span>\n      <b class=\"positive\">约 "
+ },
+ {
+  "idx": 277,
+  "count": 1,
+  "raw": "完整对比</button></div></details>"
+ },
+ {
+  "idx": 278,
+  "count": 1,
+  "raw": "当前区间没有压缩记录"
+ },
+ {
+  "idx": 279,
+  "count": 2,
+  "raw": "已改写"
+ },
+ {
+  "idx": 280,
+  "count": 3,
+  "raw": "待确认"
+ },
+ {
+  "idx": 281,
+  "count": 2,
+  "raw": "原命令"
+ },
+ {
+  "idx": 282,
+  "count": 1,
+  "raw": "命令调用"
+ },
+ {
+  "idx": 283,
+  "count": 1,
+  "raw": "命令记录"
+ },
+ {
+  "idx": 284,
+  "count": 1,
+  "raw": "<span class=\"meta\">输出压缩预估减少 "
+ },
+ {
+  "idx": 285,
+  "count": 1,
+  "raw": "</span>\n      <h3>原始命令</h3>"
+ },
+ {
+  "idx": 286,
+  "count": 1,
+  "raw": "<h3>改写结果</h3>"
+ },
+ {
+  "idx": 287,
+  "count": 1,
+  "raw": "\n      <h3>实际执行</h3>"
+ },
+ {
+  "idx": 288,
+  "count": 1,
+  "raw": "当前区间没有命令记录"
+ },
+ {
+  "idx": 289,
+  "count": 1,
+  "raw": "脱敏"
+ },
+ {
+  "idx": 290,
+  "count": 1,
+  "raw": "凭据"
+ },
+ {
+  "idx": 291,
+  "count": 1,
+  "raw": "个人信息"
+ },
+ {
+  "idx": 292,
+  "count": 1,
+  "raw": "内网 IP"
+ },
+ {
+  "idx": 293,
+  "count": 1,
+  "raw": "本地映射"
+ },
+ {
+  "idx": 294,
+  "count": 1,
+  "raw": "累计命中"
+ },
+ {
+  "idx": 295,
+  "count": 1,
+  "raw": "类型"
+ },
+ {
+  "idx": 296,
+  "count": 1,
+  "raw": "存储占用"
+ },
+ {
+  "idx": 297,
+  "count": 1,
+  "raw": "脱敏映射 · 全部时间"
+ },
+ {
+  "idx": 298,
+  "count": 1,
+  "raw": " 开"
+ },
+ {
+  "idx": 299,
+  "count": 1,
+  "raw": " 关"
+ },
+ {
+  "idx": 300,
+  "count": 1,
+  "raw": " 条 · "
+ },
+ {
+  "idx": 301,
+  "count": 1,
+  "raw": "</code>\n    <small class=\"meta\">创建 "
+ },
+ {
+  "idx": 302,
+  "count": 1,
+  "raw": " · 最近使用 "
+ },
+ {
+  "idx": 303,
+  "count": 1,
+  "raw": " · 密文 "
+ },
+ {
+  "idx": 304,
+  "count": 1,
+  "raw": " 次</b></div>"
+ },
+ {
+  "idx": 305,
+  "count": 1,
+  "raw": "本地还没有脱敏映射"
+ },
+ {
+  "idx": 306,
+  "count": 1,
+  "raw": "本地缓存已关闭"
+ },
+ {
+  "idx": 307,
+  "count": 1,
+  "raw": "手动"
+ },
+ {
+  "idx": 308,
+  "count": 1,
+  "raw": "自动"
+ },
+ {
+  "idx": 309,
+  "count": 1,
+  "raw": "没有匹配的缓存"
+ },
+ {
+  "idx": 310,
+  "count": 1,
+  "raw": "可读取条目"
+ },
+ {
+  "idx": 311,
+  "count": 2,
+  "raw": "自动归档"
+ },
+ {
+  "idx": 312,
+  "count": 2,
+  "raw": "手动保存"
+ },
+ {
+  "idx": 313,
+  "count": 1,
+  "raw": "内容占用"
+ },
+ {
+  "idx": 314,
+  "count": 1,
+  "raw": "本地缓存 · 全部时间"
+ },
+ {
+  "idx": 315,
+  "count": 1,
+  "raw": "搜索标题、内容、命令或标签"
+ },
+ {
+  "idx": 316,
+  "count": 1,
+  "raw": "\n      <select id=\"kind\" aria-label=\"缓存类型\">"
+ },
+ {
+  "idx": 317,
+  "count": 1,
+  "raw": "全部类型"
+ },
+ {
+  "idx": 318,
+  "count": 1,
+  "raw": " 字符 "
+ },
+ {
+  "idx": 319,
+  "count": 1,
+  "raw": "记录已过期、已清理或缓存已关闭。"
+ },
+ {
+  "idx": 320,
+  "count": 1,
+  "raw": " · 到期 "
+ },
+ {
+  "idx": 321,
+  "count": 1,
+  "raw": "<h3>子块 · "
+ },
+ {
+  "idx": 322,
+  "count": 1,
+  "raw": "<p class=\"warn\">部分来源已过期或清理 · "
+ },
+ {
+  "idx": 323,
+  "count": 1,
+  "raw": "<p class=\"warn\">来源内容校验失败 · "
+ },
+ {
+  "idx": 324,
+  "count": 1,
+  "raw": "暂无占用率记录"
+ },
+ {
+  "idx": 325,
+  "count": 1,
+  "raw": "Qoder 最近上报"
+ },
+ {
+  "idx": 326,
+  "count": 1,
+  "raw": "本地预算使用"
+ },
+ {
+  "idx": 327,
+  "count": 2,
+  "raw": "关闭"
+ },
+ {
+  "idx": 328,
+  "count": 1,
+  "raw": "Qoder 窗口实际占用"
+ },
+ {
+  "idx": 329,
+  "count": 1,
+  "raw": "跟踪会话"
+ },
+ {
+  "idx": 330,
+  "count": 1,
+  "raw": "活跃折叠块"
+ },
+ {
+  "idx": 331,
+  "count": 1,
+  "raw": "动态缩短已关闭。"
+ },
+ {
+  "idx": 332,
+  "count": 1,
+  "raw": "本地预算按 "
+ },
+ {
+  "idx": 333,
+  "count": 1,
+  "raw": " Tokens 生效，配置值为 "
+ },
+ {
+  "idx": 334,
+  "count": 1,
+  "raw": "动态缩短未生效，需开启总压缩、折叠、本地记忆和输出归档。"
+ },
+ {
+  "idx": 335,
+  "count": 1,
+  "raw": "动态缩短已开启。本地用量达到 "
+ },
+ {
+  "idx": 336,
+  "count": 1,
+  "raw": " Tokens 或 Qoder 窗口达到 60% 时，进一步缩短新工具结果。"
+ },
+ {
+  "idx": 337,
+  "count": 1,
+  "raw": "<p>跨会话接续已关闭，需同时启用上下文、会话历史取回和本地记忆。</p>"
+ },
+ {
+  "idx": 338,
+  "count": 1,
+  "raw": "<b class=\"warn\">建议提前接续。</b>"
+ },
+ {
+  "idx": 339,
+  "count": 1,
+  "raw": "接续到新会话后，摘录会替代原会话的完整历史。"
+ },
+ {
+  "idx": 340,
+  "count": 1,
+  "raw": "在同一项目的新会话首条输入“接续上次”，可查找最近的可用记录。"
+ },
+ {
+  "idx": 341,
+  "count": 1,
+  "raw": "接续会话 "
+ },
+ {
+  "idx": 342,
+  "count": 1,
+  "raw": "：继续处理"
+ },
+ {
+  "idx": 343,
+  "count": 1,
+  "raw": "复制下方指令，在同一项目新建会话，作为首条消息发送。"
+ },
+ {
+  "idx": 344,
+  "count": 1,
+  "raw": "</p>\n    <textarea id=\"handoff-command\" aria-label=\"接续指令，选中后复制\" readonly rows=\"2\" spellcheck=\"false\">"
+ },
+ {
+  "idx": 345,
+  "count": 1,
+  "raw": "已关闭。可在「配置」中开启，自动续答可能计费。"
+ },
+ {
+  "idx": 346,
+  "count": 1,
+  "raw": "暂未生效。请同时开启预算、会话历史取回、本地记忆与脱敏。"
+ },
+ {
+  "idx": 347,
+  "count": 1,
+  "raw": "暂缓接续："
+ },
+ {
+  "idx": 348,
+  "count": 1,
+  "raw": " 个子代理、"
+ },
+ {
+  "idx": 349,
+  "count": 1,
+  "raw": " 个待办尚未结束。"
+ },
+ {
+  "idx": 350,
+  "count": 1,
+  "raw": "存在无法匹配的任务，请手动核实。"
+ },
+ {
+  "idx": 351,
+  "count": 1,
+  "raw": "等待待办结束。"
+ },
+ {
+  "idx": 352,
+  "count": 1,
+  "raw": "当前有 "
+ },
+ {
+  "idx": 353,
+  "count": 1,
+  "raw": " 个子代理。每次接续前核验，已确认独立的后台代理不阻止主会话接续。"
+ },
+ {
+  "idx": 354,
+  "count": 1,
+  "raw": "已开启。窗口达到 60%、本地压力线或更早的估算线时，在回答结束后请求接续。自动续答可能计费。"
+ },
+ {
+  "idx": 355,
+  "count": 1,
+  "raw": "无可比读数"
+ },
+ {
+  "idx": 356,
+  "count": 1,
+  "raw": "已请求，等待可比回执"
+ },
+ {
+  "idx": 357,
+  "count": 1,
+  "raw": "新回执占用回落"
+ },
+ {
+  "idx": 358,
+  "count": 1,
+  "raw": "新回执仍在高位"
+ },
+ {
+  "idx": 359,
+  "count": 1,
+  "raw": "回落不计作宿主压缩。"
+ },
+ {
+  "idx": 360,
+  "count": 1,
+  "raw": "若无法继续，请在原聊天输入 /compact。"
+ },
+ {
+  "idx": 361,
+  "count": 1,
+  "raw": "请求时有 "
+ },
+ {
+  "idx": 362,
+  "count": 1,
+  "raw": " 个独立后台代理。"
+ },
+ {
+  "idx": 363,
+  "count": 1,
+  "raw": "已开启 · 请求 "
+ },
+ {
+  "idx": 364,
+  "count": 1,
+  "raw": " 次 · "
+ },
+ {
+  "idx": 365,
+  "count": 1,
+  "raw": "已提醒"
+ },
+ {
+  "idx": 366,
+  "count": 1,
+  "raw": "预收紧"
+ },
+ {
+  "idx": 367,
+  "count": 1,
+  "raw": "高负载"
+ },
+ {
+  "idx": 368,
+  "count": 1,
+  "raw": "建议接续"
+ },
+ {
+  "idx": 369,
+  "count": 1,
+  "raw": "按窗口占用折算"
+ },
+ {
+  "idx": 370,
+  "count": 1,
+  "raw": "按会话记录估算"
+ },
+ {
+  "idx": 371,
+  "count": 2,
+  "raw": "按上报用量计算"
+ },
+ {
+  "idx": 372,
+  "count": 1,
+  "raw": " 轮 · 压缩 "
+ },
+ {
+  "idx": 373,
+  "count": 1,
+  "raw": "<p class=\"meta\">当前区间暂无会话状态</p>"
+ },
+ {
+  "idx": 374,
+  "count": 1,
+  "raw": " Tokens\n    <small class=\"meta\">增长 "
+ },
+ {
+  "idx": 375,
+  "count": 1,
+  "raw": " · 候选 "
+ },
+ {
+  "idx": 376,
+  "count": 1,
+  "raw": "无"
+ },
+ {
+  "idx": 377,
+  "count": 1,
+  "raw": "<div class=\"context-pair\"><section><h2>最近有记录的会话</h2>"
+ },
+ {
+  "idx": 378,
+  "count": 1,
+  "raw": "</div>\n      <h3>同会话自动接续</h3><p>"
+ },
+ {
+  "idx": 379,
+  "count": 1,
+  "raw": "</p>\n      <h3>跨会话接续</h3>"
+ },
+ {
+  "idx": 380,
+  "count": 1,
+  "raw": "<p class=\"meta\">最近会话已接续 "
+ },
+ {
+  "idx": 381,
+  "count": 1,
+  "raw": " 条历史消息 · "
+ },
+ {
+  "idx": 382,
+  "count": 1,
+  "raw": " 字符 → "
+ },
+ {
+  "idx": 383,
+  "count": 1,
+  "raw": " 字符摘录"
+ },
+ {
+  "idx": 384,
+  "count": 1,
+  "raw": " · 取自末尾 8 MiB"
+ },
+ {
+  "idx": 385,
+  "count": 1,
+  "raw": "<details><summary>近期提醒 "
+ },
+ {
+  "idx": 386,
+  "count": 1,
+  "raw": "</section>\n      <section><div class=\"toolbar\"><h2>本地 CCR · billion-context</h2>"
+ },
+ {
+  "idx": 387,
+  "count": 1,
+  "raw": "折叠配置"
+ },
+ {
+  "idx": 388,
+  "count": 1,
+  "raw": "</div>\n      <div class=\"line\"><span>内置模型 · Bash 长日志</span>"
+ },
+ {
+  "idx": 389,
+  "count": 1,
+  "raw": "已启用"
+ },
+ {
+  "idx": 390,
+  "count": 1,
+  "raw": " 字符起 · CCR 门槛 "
+ },
+ {
+  "idx": 391,
+  "count": 1,
+  "raw": " Tokens · 最高 T"
+ },
+ {
+  "idx": 392,
+  "count": 1,
+  "raw": "</div>\n      <div class=\"meta\">Read 与 Grep 长文本折叠 · "
+ },
+ {
+  "idx": 393,
+  "count": 3,
+  "raw": "已勾选"
+ },
+ {
+  "idx": 394,
+  "count": 3,
+  "raw": "未勾选"
+ },
+ {
+  "idx": 395,
+  "count": 1,
+  "raw": "</div>\n      <div class=\"meta\">分段归档 · "
+ },
+ {
+  "idx": 396,
+  "count": 1,
+  "raw": "　追问补回原文 · "
+ },
+ {
+  "idx": 397,
+  "count": 1,
+  "raw": "</div>\n      <details><summary>可选代理 · "
+ },
+ {
+  "idx": 398,
+  "count": 1,
+  "raw": "在线"
+ },
+ {
+  "idx": 399,
+  "count": 1,
+  "raw": "检测中"
+ },
+ {
+  "idx": 400,
+  "count": 1,
+  "raw": "离线"
+ },
+ {
+  "idx": 401,
+  "count": 1,
+  "raw": "折叠记录"
+ },
+ {
+  "idx": 402,
+  "count": 1,
+  "raw": "<span class=\"meta\">节省约 "
+ },
+ {
+  "idx": 403,
+  "count": 2,
+  "raw": " 字符 · 字符节省比例 "
+ },
+ {
+  "idx": 404,
+  "count": 1,
+  "raw": " 个来源"
+ },
+ {
+  "idx": 405,
+  "count": 1,
+  "raw": "当前区间没有折叠记录"
+ },
+ {
+  "idx": 406,
+  "count": 1,
+  "raw": "开启"
+ },
+ {
+  "idx": 407,
+  "count": 1,
+  "raw": "空"
+ },
+ {
+  "idx": 408,
+  "count": 1,
+  "raw": "\n    <span class=\"meta\">默认 "
+ },
+ {
+  "idx": 409,
+  "count": 2,
+  "raw": " 至 "
+ },
+ {
+  "idx": 410,
+  "count": 1,
+  "raw": "已读取本地文件"
+ },
+ {
+  "idx": 411,
+  "count": 1,
+  "raw": "正在使用默认值"
+ },
+ {
+  "idx": 412,
+  "count": 1,
+  "raw": "已有备份"
+ },
+ {
+  "idx": 413,
+  "count": 1,
+  "raw": "保留 "
+ },
+ {
+  "idx": 414,
+  "count": 1,
+  "raw": " 个未知键"
+ },
+ {
+  "idx": 415,
+  "count": 1,
+  "raw": "基础开关"
+ },
+ {
+  "idx": 416,
+  "count": 1,
+  "raw": "上下文预算"
+ },
+ {
+  "idx": 417,
+  "count": 1,
+  "raw": "分层折叠"
+ },
+ {
+  "idx": 418,
+  "count": 1,
+  "raw": "<div class=\"toolbar records-head\"><div><h2>插件配置</h2><small class=\"meta\">"
+ },
+ {
+  "idx": 419,
+  "count": 1,
+  "raw": "重新读取"
+ },
+ {
+  "idx": 420,
+  "count": 1,
+  "raw": "填入全部默认值"
+ },
+ {
+  "idx": 421,
+  "count": 1,
+  "raw": "保存中"
+ },
+ {
+  "idx": 422,
+  "count": 1,
+  "raw": "保存更改"
+ },
+ {
+  "idx": 423,
+  "count": 1,
+  "raw": "<p class=\"error\">配置读取失败 · "
+ },
+ {
+  "idx": 424,
+  "count": 1,
+  "raw": "<div class=\"meta\">环境变量优先 · "
+ },
+ {
+  "idx": 425,
+  "count": 1,
+  "raw": "<small class=\"meta\">已有配置保存前备份至 config.json.bak，下一次 Hook 调用生效。</small></fieldset></div>"
+ },
+ {
+  "idx": 426,
+  "count": 1,
+  "raw": "请输入整数"
+ },
+ {
+  "idx": 427,
+  "count": 1,
+  "raw": "请输入数字"
+ },
+ {
+  "idx": 428,
+  "count": 1,
+  "raw": "请输入有效的 JSON 数组"
+ },
+ {
+  "idx": 429,
+  "count": 1,
+  "raw": "配置已保存，旧文件已备份"
+ },
+ {
+  "idx": 430,
+  "count": 1,
+  "raw": "配置已保存"
+ },
+ {
+  "idx": 431,
+  "count": 1,
+  "raw": "重新读取配置"
+ },
+ {
+  "idx": 432,
+  "count": 1,
+  "raw": "<p>重新读取会丢弃当前草稿。</p><div class=\"actions\"><button data-act=\"close\">取消</button><button data-act=\"confirm-reload\" class=\"primary\">丢弃草稿并读取</button></div>"
+ },
+ {
+  "idx": 433,
+  "count": 1,
+  "raw": "<p>读取中…</p>"
+ },
+ {
+  "idx": 434,
+  "count": 1,
+  "raw": "统计库"
+ },
+ {
+  "idx": 435,
+  "count": 1,
+  "raw": "恢复库"
+ },
+ {
+  "idx": 436,
+  "count": 1,
+  "raw": "Qoder 记录"
+ },
+ {
+  "idx": 437,
+  "count": 1,
+  "raw": "\n    <p>最近压缩 "
+ },
+ {
+  "idx": 438,
+  "count": 1,
+  "raw": "暂无"
+ },
+ {
+  "idx": 439,
+  "count": 1,
+  "raw": "注意"
+ },
+ {
+  "idx": 440,
+  "count": 1,
+  "raw": "\n    <h3>常见跳过原因</h3>"
+ },
+ {
+  "idx": 441,
+  "count": 1,
+  "raw": "此记录没有可用的原文"
+ },
+ {
+  "idx": 442,
+  "count": 1,
+  "raw": "\n    <p>工具文本预估减少 "
+ },
+ {
+  "idx": 443,
+  "count": 1,
+  "raw": " Tokens · 节省比例 "
+ },
+ {
+  "idx": 444,
+  "count": 1,
+  "raw": " 行</p>"
+ },
+ {
+  "idx": 445,
+  "count": 1,
+  "raw": "生成时间 "
+ },
+ {
+  "idx": 446,
+  "count": 1,
+  "raw": "## 请求用量"
+ },
+ {
+  "idx": 447,
+  "count": 1,
+  "raw": "| Tokens | 预估原用量 | 当前用量 |"
+ },
+ {
+  "idx": 448,
+  "count": 1,
+  "raw": "| 工具文本估算 | Tokens |"
+ },
+ {
+  "idx": 449,
+  "count": 1,
+  "raw": "| 优化前 | "
+ },
+ {
+  "idx": 450,
+  "count": 1,
+  "raw": "| 优化后 | "
+ },
+ {
+  "idx": 451,
+  "count": 1,
+  "raw": "| 减少 | "
+ },
+ {
+  "idx": 452,
+  "count": 1,
+  "raw": "工具文本缩减率 "
+ },
+ {
+  "idx": 453,
+  "count": 1,
+  "raw": "，累计预估减少 "
+ },
+ {
+  "idx": 454,
+  "count": 1,
+  "raw": " Tokens。"
+ },
+ {
+  "idx": 455,
+  "count": 1,
+  "raw": "本期回查估算 · "
+ },
+ {
+  "idx": 456,
+  "count": 1,
+  "raw": "## 会话消耗（Tokens）"
+ },
+ {
+  "idx": 457,
+  "count": 1,
+  "raw": "| 会话 | 用量 | 输入 | 输出 | 实报 | 补估 | 未拆分 | 依据 | 预估节省 | 节省比例 |"
+ },
+ {
+  "idx": 458,
+  "count": 1,
+  "raw": "## 主动上下文优化 · 综合预估"
+ },
+ {
+  "idx": 459,
+  "count": 1,
+  "raw": "| 项目 | 数值 |"
+ },
+ {
+  "idx": 460,
+  "count": 1,
+  "raw": "| 计费口径 | Credits |"
+ },
+ {
+  "idx": 461,
+  "count": 1,
+  "raw": "| 已记录消耗 | "
+ },
+ {
+  "idx": 462,
+  "count": 1,
+  "raw": "已知部分 · "
+ },
+ {
+  "idx": 463,
+  "count": 1,
+  "raw": "预估原消耗 | "
+ },
+ {
+  "idx": 464,
+  "count": 1,
+  "raw": "| 预估节省 | "
+ },
+ {
+  "idx": 465,
+  "count": 1,
+  "raw": " · 节省比例 | "
+ },
+ {
+  "idx": 466,
+  "count": 1,
+  "raw": "本地可读记录涵盖 "
+ },
+ {
+  "idx": 467,
+  "count": 1,
+  "raw": " 次请求，"
+ },
+ {
+  "idx": 468,
+  "count": 1,
+  "raw": " 次有扣费回执（其中 "
+ },
+ {
+  "idx": 469,
+  "count": 1,
+  "raw": " 次含补估），"
+ },
+ {
+  "idx": 470,
+  "count": 1,
+  "raw": " 次免计费。"
+ },
+ {
+  "idx": 471,
+  "count": 1,
+  "raw": " 次请求缺少计费字段，"
+ },
+ {
+  "idx": 472,
+  "count": 1,
+  "raw": " 个会话记录不全。"
+ },
+ {
+  "idx": 473,
+  "count": 1,
+  "raw": "## 用量趋势（Credits）"
+ },
+ {
+  "idx": 474,
+  "count": 1,
+  "raw": "| 时段 | 请求 | 实扣 | 节省比例 |"
+ },
+ {
+  "idx": 475,
+  "count": 1,
+  "raw": "## 会话对账（Credits）"
+ },
+ {
+  "idx": 476,
+  "count": 1,
+  "raw": "| 会话 | 总请求 | 有扣费回执 | 实扣 | 预估原消耗 | 预估节省 | 节省比例 | 逐笔节省率 | 未纳入逐笔的实扣 |"
+ },
+ {
+  "idx": 477,
+  "count": 1,
+  "raw": "未标记"
+ },
+ {
+  "idx": 478,
+  "count": 1,
+  "raw": "## 工具压缩趋势与会话（估算，不含折叠）"
+ },
+ {
+  "idx": 479,
+  "count": 1,
+  "raw": "| 时段 | 调用 | 压缩前 | 压缩后 | 减少 | 节省比例 |"
+ },
+ {
+  "idx": 480,
+  "count": 1,
+  "raw": "## 当前页会话"
+ },
+ {
+  "idx": 481,
+  "count": 1,
+  "raw": "| 会话 | 调用 | 预估减少 | 节省比例 |"
+ },
+ {
+  "idx": 482,
+  "count": 1,
+  "raw": "导出已取消"
+ },
+ {
+  "idx": 483,
+  "count": 1,
+  "raw": "报告已导出"
+ },
+ {
+  "idx": 484,
+  "count": 1,
+  "raw": "清除 30 天前的对比原文，保留统计"
+ },
+ {
+  "idx": 485,
+  "count": 1,
+  "raw": "清除全部对比原文，保留统计"
+ },
+ {
+  "idx": 486,
+  "count": 1,
+  "raw": "删除 30 天前的记录"
+ },
+ {
+  "idx": 487,
+  "count": 1,
+  "raw": "删除 90 天前的记录"
+ },
+ {
+  "idx": 488,
+  "count": 1,
+  "raw": "删除全部 Qoder 历史统计"
+ },
+ {
+  "idx": 489,
+  "count": 2,
+  "raw": "清理本地统计"
+ },
+ {
+  "idx": 490,
+  "count": 1,
+  "raw": "<p>仅处理本机 Qoder 与 Qoder CLI 的统计库。操作不可撤销。</p>\n    <select id=\"cleanup-mode\" aria-label=\"清理范围\">"
+ },
+ {
+  "idx": 491,
+  "count": 1,
+  "raw": "</select>\n    <div class=\"actions\"><button data-act=\"close\">取消</button><button class=\"danger\" data-act=\"confirm-clear\">"
+ },
+ {
+  "idx": 492,
+  "count": 1,
+  "raw": "确认清理</button></div>"
+ },
+ {
+  "idx": 493,
+  "count": 1,
+  "raw": "<p>正在清理…</p>"
+ },
+ {
+  "idx": 494,
+  "count": 1,
+  "raw": "已处理 "
+ },
+ {
+  "idx": 495,
+  "count": 1,
+  "raw": " 条记录，回收 "
+ },
+ {
+  "idx": 496,
+  "count": 1,
+  "raw": "请核对清理结果"
+ },
+ {
+  "idx": 497,
+  "count": 1,
+  "raw": "无法打开对应会话"
+ },
+ {
+  "idx": 498,
+  "count": 1,
+  "raw": "工具输出对比"
+ },
+ {
+  "idx": 499,
+  "count": 1,
+  "raw": "已填入全部默认值，保存后生效"
+ },
+ {
+  "idx": 500,
+  "count": 1,
+  "raw": "Qoder MCP Apps 协议版本不兼容，请更新客户端。"
+ },
+ {
+  "idx": 501,
+  "count": 1,
+  "raw": "连接失败"
+ },
+ {
+  "idx": 502,
+  "count": 1,
+  "raw": "<button data-act=\"refresh\" class=\"outline\">重新连接</button>"
+ }
+]

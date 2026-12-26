@@ -15,7 +15,7 @@ EXCLUDE_DIRS = {
     "node_modules",
     "__MACOSX",
 }
-EXCLUDE_FILES = {".gitignore", ".DS_Store", "Thumbs.db"}
+EXCLUDE_FILES = {".gitignore", ".DS_Store", "Thumbs.db", "UPSTREAM.md"}
 SKIP_SUFFIXES = {".pyc", ".pyo", ".log", ".db", ".sqlite", ".sqlite3"}
 REQUIRED_ENTRIES = {
     ".qoder-plugin/plugin.json",

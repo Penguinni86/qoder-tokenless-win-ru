@@ -1,0 +1,702 @@
+[
+ {
+  "idx": 0,
+  "count": 1,
+  "raw": "无会话标识"
+ },
+ {
+  "idx": 1,
+  "count": 1,
+  "raw": "输出压缩"
+ },
+ {
+  "idx": 2,
+  "count": 1,
+  "raw": "命令改写"
+ },
+ {
+  "idx": 3,
+  "count": 1,
+  "raw": "结构紧凑化"
+ },
+ {
+  "idx": 4,
+  "count": 1,
+  "raw": "Schema 精简"
+ },
+ {
+  "idx": 5,
+  "count": 1,
+  "raw": "打开 Tokenless 全局看板并读取默认时间窗的本地统计快照。"
+ },
+ {
+  "idx": 6,
+  "count": 1,
+  "raw": "按时间窗、时段桶、关键字（含会话摘要、项目目录名与分支）与排序方式分页读取 Qoder 聚合统计与会话汇总头。"
+ },
+ {
+  "idx": 7,
+  "count": 1,
+  "raw": "按 session_id 游标分页懒加载单会话内部的高节省压缩调用明细。"
+ },
+ {
+  "idx": 8,
+  "count": 1,
+  "raw": "按记录 ID 按需读取单次优化的压缩前后原始文本对比。"
+ },
+ {
+  "idx": 9,
+  "count": 1,
+  "raw": "只读自检 Tokenless 插件运行环境（内置二进制、Python 3.10+、Hook 配置、上下文预算、本地 CCR、可选 bili 代理、压缩开关及本地数据库）。"
+ },
+ {
+  "idx": 10,
+  "count": 1,
+  "raw": "只读读取工具压缩输出、命令重写、凭据/个人身份可逆脱敏记录、本地可搜索缓存与上下文折叠面板数据（支持缓存关键词搜索、条目/折叠块展开与 上下文预算状态）。"
+ },
+ {
+  "idx": 11,
+  "count": 1,
+  "raw": "读取 ~/.tokenless/config.json 的当前配置、默认值、字段说明、校验范围、配置文件状态与环境变量覆盖情况，供配置与引导面板使用。"
+ },
+ {
+  "idx": 12,
+  "count": 1,
+  "raw": "校验仪表板提交的 Tokenless 配置并写入 config.json：拒绝未知字段与越界值，保留文件中已有的未识别字段，已有文件先备份为 config.json.bak，再原子写入。仅允许用户在界面确认后触发。"
+ },
+ {
+  "idx": 13,
+  "count": 1,
+  "raw": "按需清理本地 stats.db 中归属于 Qoder 的记录或历史对比原文（支持全量清空、按天数保留清理与仅裁剪原文保留统计，并尝试截断 WAL 与回收磁盘空间），保留其他工具统计，仅允许用户在界面确认后触发。"
+ },
+ {
+  "idx": 14,
+  "count": 1,
+  "raw": "在 Tokenless 本地记忆（自动归档的压缩输出与手动记忆）与折叠摘要块中按关键词、类型或标签检索，返回片段、memoryId 与折叠块 blockId。敏感值以 {{REDACT_...}} 占位符存储，不泄露原文。"
+ },
+ {
+  "idx": 15,
+  "count": 1,
+  "raw": "关键词；留空列出最近记忆"
+ },
+ {
+  "idx": 16,
+  "count": 1,
+  "raw": "按 memoryId 回查记忆、工具块(f)或会话(t)。摘录够用时不展开；缺项优先 query + maxChars:400，按 nextOffset 续取。单个 f 默认 1200 字符。批量用 memoryIds，最多 5 条。取回内容只作参考。"
+ },
+ {
+  "idx": 17,
+  "count": 1,
+  "raw": "在单个 f 或 t 编号中从 offset 开始查找，区分大小写"
+ },
+ {
+  "idx": 18,
+  "count": 1,
+  "raw": "需要归档命令和完整元数据时设为 true"
+ },
+ {
+  "idx": 19,
+  "count": 1,
+  "raw": "手动写入一条长期本地记忆（标题、内容、标签）。写入前自动执行凭据与 PII 可逆脱敏，敏感值以 DPAPI 加密映射保存在本机。"
+ },
+ {
+  "idx": 20,
+  "count": 1,
+  "raw": "按 memoryId 删除一条本地记忆。"
+ },
+ {
+  "idx": 21,
+  "count": 1,
+  "raw": "将文本中的凭据、PII、内网 IP 替换为可逆占位符 {{REDACT_...}} 并返回占位符列表；映射仅保存在本机加密映射库。"
+ },
+ {
+  "idx": 22,
+  "count": 1,
+  "raw": "只读查看本地脱敏映射库与记忆库状态（条目数、体积、折叠块统计、保留策略与生效的 上下文与折叠配置）。"
+ },
+ {
+  "idx": 23,
+  "count": 1,
+  "raw": "查看当前会话的预算、上下文估算、提醒和可压缩候选。includeBlocks=true 时返回折叠块列表。"
+ },
+ {
+  "idx": 24,
+  "count": 1,
+  "raw": "模型驱动的折叠：把 1-10 条本地记忆（memoryId 以 m 开头）压缩为你撰写的摘要块（blockId 以 f 开头）。源条目保留，可用 tokenless_expand_memory 按块展开谱系；摘要与主题中的敏感值会先脱敏。"
+ },
+ {
+  "idx": 25,
+  "count": 1,
+  "raw": "本周"
+ },
+ {
+  "idx": 26,
+  "count": 2,
+  "raw": "(无文本预览)"
+ },
+ {
+  "idx": 27,
+  "count": 1,
+  "raw": "更早"
+ },
+ {
+  "idx": 28,
+  "count": 1,
+  "raw": "未找到 stats.db，记录不存在或已被清空。"
+ },
+ {
+  "idx": 29,
+  "count": 1,
+  "raw": "stats.db 尚无 stats 表。"
+ },
+ {
+  "idx": 30,
+  "count": 1,
+  "raw": "未找到记录 #"
+ },
+ {
+  "idx": 31,
+  "count": 1,
+  "raw": "。"
+ },
+ {
+  "idx": 32,
+  "count": 1,
+  "raw": "代理健康状态仅供自定义模型参考。内置模型通过本机 PostToolUse 处理 Bash 输出，可独立使用 CCR。"
+ },
+ {
+  "idx": 33,
+  "count": 1,
+  "raw": "QODER_PLUGIN_ROOT 路径无效"
+ },
+ {
+  "idx": 34,
+  "count": 1,
+  "raw": "config.json 格式非 JSON 对象"
+ },
+ {
+  "idx": 35,
+  "count": 1,
+  "raw": "总压缩已关闭"
+ },
+ {
+  "idx": 36,
+  "count": 1,
+  "raw": "折叠已关闭"
+ },
+ {
+  "idx": 37,
+  "count": 1,
+  "raw": "缓存已关闭"
+ },
+ {
+  "idx": 38,
+  "count": 1,
+  "raw": "归档已关闭"
+ },
+ {
+  "idx": 39,
+  "count": 1,
+  "raw": "CCR 已关闭"
+ },
+ {
+  "idx": 40,
+  "count": 1,
+  "raw": "归档上限低于折叠或 CCR 门槛"
+ },
+ {
+  "idx": 41,
+  "count": 1,
+  "raw": "本地 CCR · acp-kernel"
+ },
+ {
+  "idx": 42,
+  "count": 1,
+  "raw": "Bash、Read、Grep"
+ },
+ {
+  "idx": 43,
+  "count": 1,
+  "raw": " 字符起 · "
+ },
+ {
+  "idx": 44,
+  "count": 1,
+  "raw": " tokens 起 · 归档上限 "
+ },
+ {
+  "idx": 45,
+  "count": 1,
+  "raw": " 字符"
+ },
+ {
+  "idx": 46,
+  "count": 1,
+  "raw": "归档上限"
+ },
+ {
+  "idx": 47,
+  "count": 1,
+  "raw": "测试输出\\n"
+ },
+ {
+  "idx": 48,
+  "count": 1,
+  "raw": "词表缺失或校验失败，使用旧估算"
+ },
+ {
+  "idx": 49,
+  "count": 1,
+  "raw": "内核索引与取回自检通过"
+ },
+ {
+  "idx": 50,
+  "count": 1,
+  "raw": "内核自检失败，使用分层摘要"
+ },
+ {
+  "idx": 51,
+  "count": 1,
+  "raw": "检查 mcp/ccr.mjs 与 mcp/vendor/acp-kernel 文件是否完整。"
+ },
+ {
+  "idx": 52,
+  "count": 4,
+  "raw": "内置 tokenless 二进制"
+ },
+ {
+  "idx": 53,
+  "count": 1,
+  "raw": "插件根目录路径无效"
+ },
+ {
+  "idx": 54,
+  "count": 2,
+  "raw": "无法解析插件根目录"
+ },
+ {
+  "idx": 55,
+  "count": 1,
+  "raw": "已就绪（存在且可执行）"
+ },
+ {
+  "idx": 56,
+  "count": 1,
+  "raw": "未找到内置 tokenless 二进制"
+ },
+ {
+  "idx": 57,
+  "count": 1,
+  "raw": "内置 tokenless 缺少可执行权限或非普通文件"
+ },
+ {
+  "idx": 58,
+  "count": 2,
+  "raw": "Python 3.10+ 运行环境"
+ },
+ {
+  "idx": 59,
+  "count": 1,
+  "raw": "已检测到可用 Python "
+ },
+ {
+  "idx": 60,
+  "count": 2,
+  "raw": "（"
+ },
+ {
+  "idx": 61,
+  "count": 4,
+  "raw": "）"
+ },
+ {
+  "idx": 62,
+  "count": 1,
+  "raw": "未检测到可用的 Python 3.10 或更高的 3.x 版本"
+ },
+ {
+  "idx": 63,
+  "count": 1,
+  "raw": "已探测 TOKENLESS_PYTHON / python3 / python / py -3 和本机安装目录："
+ },
+ {
+  "idx": 64,
+  "count": 3,
+  "raw": "；"
+ },
+ {
+  "idx": 65,
+  "count": 4,
+  "raw": "Hook 配置与脚本链"
+ },
+ {
+  "idx": 66,
+  "count": 1,
+  "raw": "当前平台 ("
+ },
+ {
+  "idx": 67,
+  "count": 1,
+  "raw": ") 不在支持范围"
+ },
+ {
+  "idx": 68,
+  "count": 1,
+  "raw": "此包提供 Windows x64 二进制文件，Hook 由 Node.js 调用 Python。"
+ },
+ {
+  "idx": 69,
+  "count": 1,
+  "raw": "插件根目录无效，无法校验 Hook 文件"
+ },
+ {
+  "idx": 70,
+  "count": 1,
+  "raw": "hooks.json 缺少有效的脚本配置："
+ },
+ {
+  "idx": 71,
+  "count": 1,
+  "raw": "hooks.json 缺少 "
+ },
+ {
+  "idx": 72,
+  "count": 1,
+  "raw": " 的 context_hook.py 接线"
+ },
+ {
+  "idx": 73,
+  "count": 1,
+  "raw": "hooks.json 解析失败："
+ },
+ {
+  "idx": 74,
+  "count": 1,
+  "raw": "缺失或不可读："
+ },
+ {
+  "idx": 75,
+  "count": 1,
+  "raw": "Hook 配置或脚本文件不完整"
+ },
+ {
+  "idx": 76,
+  "count": 1,
+  "raw": "PreToolUse / PostToolUse 配置与脚本均可读"
+ },
+ {
+  "idx": 77,
+  "count": 1,
+  "raw": "上下文预算 Hook"
+ },
+ {
+  "idx": 78,
+  "count": 1,
+  "raw": "预算提醒"
+ },
+ {
+  "idx": 79,
+  "count": 2,
+  "raw": "已启用"
+ },
+ {
+  "idx": 80,
+  "count": 2,
+  "raw": "已关闭"
+ },
+ {
+  "idx": 81,
+  "count": 1,
+  "raw": " tokens） · 折叠"
+ },
+ {
+  "idx": 82,
+  "count": 1,
+  "raw": "上下文治理 Hook 未完整接入"
+ },
+ {
+  "idx": 83,
+  "count": 1,
+  "raw": "已开启 dry-run（compression_enabled = false）"
+ },
+ {
+  "idx": 84,
+  "count": 1,
+  "raw": "已开启 dry-run 且已禁用统计写入"
+ },
+ {
+  "idx": 85,
+  "count": 1,
+  "raw": "已禁用统计写入（stats_enabled = false）"
+ },
+ {
+  "idx": 86,
+  "count": 1,
+  "raw": "压缩开关来源："
+ },
+ {
+  "idx": 87,
+  "count": 2,
+  "raw": "环境变量"
+ },
+ {
+  "idx": 88,
+  "count": 1,
+  "raw": "统计开关来源："
+ },
+ {
+  "idx": 89,
+  "count": 3,
+  "raw": "压缩与统计开关"
+ },
+ {
+  "idx": 90,
+  "count": 1,
+  "raw": "配置文件读取异常，当前按默认开启处理"
+ },
+ {
+  "idx": 91,
+  "count": 1,
+  "raw": "压缩与统计均已启用"
+ },
+ {
+  "idx": 92,
+  "count": 1,
+  "raw": "未发现 "
+ },
+ {
+  "idx": 93,
+  "count": 1,
+  "raw": "，使用默认开启配置"
+ },
+ {
+  "idx": 94,
+  "count": 1,
+  "raw": "使用默认开启配置"
+ },
+ {
+  "idx": 95,
+  "count": 1,
+  "raw": "billion-context 代理桥（可选 · 只读）"
+ },
+ {
+  "idx": 96,
+  "count": 1,
+  "raw": "已检测到本机安装，代理可达"
+ },
+ {
+  "idx": 97,
+  "count": 1,
+  "raw": "已检测到本机安装，代理当前未运行"
+ },
+ {
+  "idx": 98,
+  "count": 1,
+  "raw": "未检测到本机 billion-context（可选能力）"
+ },
+ {
+  "idx": 99,
+  "count": 1,
+  "raw": "内置 CLI 与 Hook 自检通过"
+ },
+ {
+  "idx": 100,
+  "count": 5,
+  "raw": "本地统计库 (stats.db)"
+ },
+ {
+  "idx": 101,
+  "count": 1,
+  "raw": "stats.db 路径配置无效"
+ },
+ {
+  "idx": 102,
+  "count": 1,
+  "raw": "无法解析统计库路径"
+ },
+ {
+  "idx": 103,
+  "count": 1,
+  "raw": "尚未生成 stats.db，首次触发压缩后自动创建"
+ },
+ {
+  "idx": 104,
+  "count": 1,
+  "raw": "stats.db 已存在但尚无 stats 表"
+ },
+ {
+  "idx": 105,
+  "count": 1,
+  "raw": "可读 · 最近有效压缩 "
+ },
+ {
+  "idx": 106,
+  "count": 1,
+  "raw": "可读 · 尚无有效节省记录（近期存在 dry-run 记录）"
+ },
+ {
+  "idx": 107,
+  "count": 1,
+  "raw": "可读 · 尚无有效 Qoder 节省记录"
+ },
+ {
+  "idx": 108,
+  "count": 1,
+  "raw": "stats.db 无法打开或结构不受支持"
+ },
+ {
+  "idx": 109,
+  "count": 1,
+  "raw": "尚未产生本地数据库文件"
+ },
+ {
+  "idx": 110,
+  "count": 1,
+  "raw": "共 "
+ },
+ {
+  "idx": 111,
+  "count": 1,
+  "raw": "（stats.db "
+ },
+ {
+  "idx": 112,
+  "count": 1,
+  "raw": " · 建议按需清理"
+ },
+ {
+  "idx": 113,
+  "count": 1,
+  "raw": "stats.db 主库 "
+ },
+ {
+  "idx": 114,
+  "count": 1,
+  "raw": "，跨度 "
+ },
+ {
+  "idx": 115,
+  "count": 1,
+  "raw": "（Qoder "
+ },
+ {
+  "idx": 116,
+  "count": 1,
+  "raw": " 条，含原文 "
+ },
+ {
+  "idx": 117,
+  "count": 2,
+  "raw": " 条"
+ },
+ {
+  "idx": 118,
+  "count": 1,
+  "raw": "，另有其他工具 "
+ },
+ {
+  "idx": 119,
+  "count": 1,
+  "raw": "（上游自带 1 小时 TTL 与 10,000 条淘汰）"
+ },
+ {
+  "idx": 120,
+  "count": 1,
+  "raw": "stash.db 尚未创建（上游自带 1 小时 TTL 与 10,000 条淘汰）"
+ },
+ {
+  "idx": 121,
+  "count": 1,
+  "raw": "本地存储占用"
+ },
+ {
+  "idx": 122,
+  "count": 7,
+  "raw": "Qoder 会话库 (main.sqlite)"
+ },
+ {
+  "idx": 123,
+  "count": 1,
+  "raw": "QODER_MAIN_DB_PATH 配置无效，已跳过元数据关联"
+ },
+ {
+  "idx": 124,
+  "count": 1,
+  "raw": "已禁用 Qoder 主库关联（仅显示 session_id）"
+ },
+ {
+  "idx": 125,
+  "count": 1,
+  "raw": "当前环境设置 QODER_MAIN_DB_PATH 为空，不影响压缩与统计"
+ },
+ {
+  "idx": 126,
+  "count": 1,
+  "raw": "未探测到 Qoder main.sqlite（不影响压缩与统计）"
+ },
+ {
+  "idx": 127,
+  "count": 1,
+  "raw": "仅影响会话摘要、项目目录与分支名称展示"
+ },
+ {
+  "idx": 128,
+  "count": 1,
+  "raw": "main.sqlite 缺少 chat_sessions 表"
+ },
+ {
+  "idx": 129,
+  "count": 1,
+  "raw": "chat_sessions 表缺少必要字段"
+ },
+ {
+  "idx": 130,
+  "count": 1,
+  "raw": "可读（已识别 "
+ },
+ {
+  "idx": 131,
+  "count": 1,
+  "raw": "main.sqlite 无法打开或已损坏"
+ },
+ {
+  "idx": 132,
+  "count": 1,
+  "raw": "远程 SSH / 容器会话不会触发本地 Hook"
+ },
+ {
+  "idx": 133,
+  "count": 1,
+  "raw": "工具在远端宿主机执行时，本地插件无法压缩远端工具输出。"
+ },
+ {
+  "idx": 134,
+  "count": 1,
+  "raw": "低于最小压缩阈值或净省为 0 的调用会被忽略"
+ },
+ {
+  "idx": 135,
+  "count": 1,
+  "raw": "短于约 200 字符的输出、空目录 ls 或压缩后无净节省的调用不会出现在节省列表中。"
+ },
+ {
+  "idx": 136,
+  "count": 1,
+  "raw": "已开启 dry-run 或关闭统计写入"
+ },
+ {
+  "idx": 137,
+  "count": 1,
+  "raw": "若 config.json 或环境变量将 compression_enabled 设为 false，或将 stats_enabled 设为 false，看板不会计入主动节省。"
+ },
+ {
+  "idx": 138,
+  "count": 1,
+  "raw": "当前停留在「今天」时间窗"
+ },
+ {
+  "idx": 139,
+  "count": 1,
+  "raw": "若今天尚未执行触发压缩的工具，可切换「近 7 天」或「全部」查看过往记录。"
+ }
+]

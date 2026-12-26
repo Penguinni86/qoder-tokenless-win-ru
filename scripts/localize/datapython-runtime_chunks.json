@@ -1,0 +1,17 @@
+[
+ {
+  "idx": 0,
+  "count": 1,
+  "raw": ": 未返回有效的 Python 3 版本号"
+ },
+ {
+  "idx": 1,
+  "count": 1,
+  "raw": "python (本地安装回退)"
+ },
+ {
+  "idx": 2,
+  "count": 1,
+  "raw": ": PATH 中未找到"
+ }
+]

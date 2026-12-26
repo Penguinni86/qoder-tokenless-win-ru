@@ -1,0 +1,226 @@
+[
+{
+"idx": 0,
+"type": "FSTRING_MIDDLE",
+"val": "找不到本项目的可用会话 ",
+"raw": "找不到本项目的可用会话 ",
+"line": 25
+},
+{
+"idx": 1,
+"type": "FSTRING_MIDDLE",
+"val": "，请检查插件和会话记录。",
+"raw": "，请检查插件和会话记录。",
+"line": 25
+},
+{
+"idx": 2,
+"type": "FSTRING_MIDDLE",
+"val": "无法确认会话 ",
+"raw": "无法确认会话 ",
+"line": 29
+},
+{
+"idx": 3,
+"type": "FSTRING_MIDDLE",
+"val": " 的有效用户历史，请检查会话记录和当前分支。",
+"raw": " 的有效用户历史，请检查会话记录和当前分支。",
+"line": 29
+},
+{
+"idx": 4,
+"type": "STRING",
+"val": "滚动接续需要在面板中开启上下文、跨会话接续和本地记忆。",
+"raw": "\"滚动接续需要在面板中开启上下文、跨会话接续和本地记忆。\"",
+"line": 47
+},
+{
+"idx": 5,
+"type": "STRING",
+"val": "滚动接续需要同时保留新旧两个会话，请将上下文状态保留数设为至少 2。",
+"raw": "\"滚动接续需要同时保留新旧两个会话，请将上下文状态保留数设为至少 2。\"",
+"line": 49
+},
+{
+"idx": 6,
+"type": "STRING",
+"val": "这条输入本身已达预算，请分段提交或改用文件按需读取。",
+"raw": "\"这条输入本身已达预算，请分段提交或改用文件按需读取。\"",
+"line": 52
+},
+{
+"idx": 7,
+"type": "FSTRING_MIDDLE",
+"val": "接续会话 ",
+"raw": "接续会话 ",
+"line": 59
+},
+{
+"idx": 8,
+"type": "FSTRING_MIDDLE",
+"val": "：\\n",
+"raw": "：\\n",
+"line": 59
+},
+{
+"idx": 9,
+"type": "FSTRING_MIDDLE",
+"val": "会话 ",
+"raw": "会话 ",
+"line": 65
+},
+{
+"idx": 10,
+"type": "FSTRING_MIDDLE",
+"val": " 的有效历史无法读取，已暂停接续。",
+"raw": " 的有效历史无法读取，已暂停接续。",
+"line": 65
+},
+{
+"idx": 11,
+"type": "STRING",
+"val": "本轮输入和接续摘录合计已达预算，请缩短输入。",
+"raw": "\"本轮输入和接续摘录合计已达预算，请缩短输入。\"",
+"line": 67
+},
+{
+"idx": 12,
+"type": "STRING",
+"val": "继续",
+"raw": "\"继续\"",
+"line": 73
+},
+{
+"idx": 13,
+"type": "STRING",
+"val": "滚动接续",
+"raw": "\"滚动接续\"",
+"line": 73
+},
+{
+"idx": 14,
+"type": "STRING",
+"val": "新建",
+"raw": "\"新建\"",
+"line": 73
+},
+{
+"idx": 15,
+"type": "FSTRING_MIDDLE",
+"val": "退出码 ",
+"raw": "退出码 ",
+"line": 91
+},
+{
+"idx": 16,
+"type": "FSTRING_MIDDLE",
+"val": "，缺少成功回执",
+"raw": "，缺少成功回执",
+"line": 91
+},
+{
+"idx": 17,
+"type": "FSTRING_MIDDLE",
+"val": " 未完成，",
+"raw": " 未完成，",
+"line": 92
+},
+{
+"idx": 18,
+"type": "STRING",
+"val": "Qoder CLI 的回执会话编号与请求不符，请核对会话列表。",
+"raw": "\"Qoder CLI 的回执会话编号与请求不符，请核对会话列表。\"",
+"line": 94
+},
+{
+"idx": 19,
+"type": "FSTRING_MIDDLE",
+"val": "新会话未确认载入历史，请保留原会话 ",
+"raw": "新会话未确认载入历史，请保留原会话 ",
+"line": 98
+},
+{
+"idx": 20,
+"type": "FSTRING_MIDDLE",
+"val": "。",
+"raw": "。",
+"line": 98
+},
+{
+"idx": 21,
+"type": "FSTRING_MIDDLE",
+"val": "，Qoder 窗口 ",
+"raw": "，Qoder 窗口 ",
+"line": 100
+},
+{
+"idx": 22,
+"type": "STRING",
+"val": "请求输入",
+"raw": "\"请求输入\"",
+"line": 101
+},
+{
+"idx": 23,
+"type": "STRING",
+"val": "按窗口推算",
+"raw": "\"按窗口推算\"",
+"line": 101
+},
+{
+"idx": 24,
+"type": "STRING",
+"val": "按记录估算",
+"raw": "\"按记录估算\"",
+"line": 101
+},
+{
+"idx": 25,
+"type": "STRING",
+"val": "使用 Qoder CLI 滚动接续。每行发送一条消息，输入 /exit 退出。",
+"raw": "\"使用 Qoder CLI 滚动接续。每行发送一条消息，输入 /exit 退出。\"",
+"line": 107
+},
+{
+"idx": 26,
+"type": "STRING",
+"val": "Qoder CLI 模型 ID，默认沿用宿主设置",
+"raw": "\"Qoder CLI 模型 ID，默认沿用宿主设置\"",
+"line": 108
+},
+{
+"idx": 27,
+"type": "STRING",
+"val": "继续同一项目的会话 UUID",
+"raw": "\"继续同一项目的会话 UUID\"",
+"line": 109
+},
+{
+"idx": 28,
+"type": "STRING",
+"val": "将整个标准输入作为一条消息",
+"raw": "\"将整个标准输入作为一条消息\"",
+"line": 110
+},
+{
+"idx": 29,
+"type": "STRING",
+"val": "使用宿主已启用的插件，省略 --plugin-dir",
+"raw": "\"使用宿主已启用的插件，省略 --plugin-dir\"",
+"line": 111
+},
+{
+"idx": 30,
+"type": "STRING",
+"val": "请先安装 Qoder CLI 并将 qodercli 加入 PATH。",
+"raw": "\"请先安装 Qoder CLI 并将 qodercli 加入 PATH。\"",
+"line": 115
+},
+{
+"idx": 31,
+"type": "STRING",
+"val": "你 > ",
+"raw": "\"你 > \"",
+"line": 128
+}
+]

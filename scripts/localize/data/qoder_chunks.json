@@ -1,0 +1,82 @@
+[
+ {
+  "idx": 0,
+  "count": 1,
+  "raw": "node guard/qoder.mjs prepare|verify|launch <原安装目录> <独立副本目录>\\n"
+ },
+ {
+  "idx": 1,
+  "count": 1,
+  "raw": "node guard/qoder.mjs run <原安装目录> [Worker 参数...]"
+ },
+ {
+  "idx": 2,
+  "count": 1,
+  "raw": "拒绝符号链接或目录联接 "
+ },
+ {
+  "idx": 3,
+  "count": 1,
+  "raw": "需要单一 Qoder 或 Qoder CN 的安装目录"
+ },
+ {
+  "idx": 4,
+  "count": 1,
+  "raw": "原安装与副本必须是独立、互不包含的目录"
+ },
+ {
+  "idx": 5,
+  "count": 1,
+  "raw": "副本 Worker 与保护版本不一致"
+ },
+ {
+  "idx": 6,
+  "count": 1,
+  "raw": "副本文件与安装版本不一致 "
+ },
+ {
+  "idx": 7,
+  "count": 1,
+  "raw": "拒绝复制符号链接或目录联接 "
+ },
+ {
+  "idx": 8,
+  "count": 1,
+  "raw": "仅支持 Windows 桌面"
+ },
+ {
+  "idx": 9,
+  "count": 1,
+  "raw": "请先完全退出已运行的 "
+ },
+ {
+  "idx": 10,
+  "count": 1,
+  "raw": "，避免请求转交原进程"
+ },
+ {
+  "idx": 11,
+  "count": 1,
+  "raw": "无法确认桌面进程状态，已停止启动"
+ },
+ {
+  "idx": 12,
+  "count": 1,
+  "raw": "已创建进程 PID "
+ },
+ {
+  "idx": 13,
+  "count": 1,
+  "raw": "无法确认 Worker 入口"
+ },
+ {
+  "idx": 14,
+  "count": 1,
+  "raw": "Worker 已缓存，无法确认保护生效"
+ },
+ {
+  "idx": 15,
+  "count": 1,
+  "raw": "保护副本校验通过 "
+ }
+]

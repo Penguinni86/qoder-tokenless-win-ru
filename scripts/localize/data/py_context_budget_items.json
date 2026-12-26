@@ -1,0 +1,205 @@
+[
+{
+"idx": 0,
+"type": "STRING",
+"val": "保留精确错误、路径行号、签名、关键代码、决策依据和数值，减少重复日志与重复读取。",
+"raw": "\"保留精确错误、路径行号、签名、关键代码、决策依据和数值，减少重复日志与重复读取。\"",
+"line": 30
+},
+{
+"idx": 1,
+"type": "STRING",
+"val": "％",
+"raw": "\"％\"",
+"line": 1320
+},
+{
+"idx": 2,
+"type": "FSTRING_MIDDLE",
+"val": " · 约 ",
+"raw": " · 约 ",
+"line": 1330
+},
+{
+"idx": 3,
+"type": "FSTRING_MIDDLE",
+"val": " 字符 · ",
+"raw": " 字符 · ",
+"line": 1331
+},
+{
+"idx": 4,
+"type": "STRING",
+"val": "已达到紧急提醒线",
+"raw": "\"已达到紧急提醒线\"",
+"line": 1340
+},
+{
+"idx": 5,
+"type": "STRING",
+"val": "已达到压力提醒线",
+"raw": "\"已达到压力提醒线\"",
+"line": 1341
+},
+{
+"idx": 6,
+"type": "STRING",
+"val": "已明显增长",
+"raw": "\"已明显增长\"",
+"line": 1342
+},
+{
+"idx": 7,
+"type": "FSTRING_MIDDLE",
+"val": "【Tokenless】活跃上下文",
+"raw": "【Tokenless】活跃上下文",
+"line": 1344
+},
+{
+"idx": 8,
+"type": "FSTRING_MIDDLE",
+"val": "，目标预算 ",
+"raw": "，目标预算 ",
+"line": 1344
+},
+{
+"idx": 9,
+"type": "FSTRING_MIDDLE",
+"val": " tokens。",
+"raw": " tokens。",
+"line": 1344
+},
+{
+"idx": 10,
+"type": "STRING",
+"val": "仅在当前步骤无需原文时考虑折叠。",
+"raw": "\"仅在当前步骤无需原文时考虑折叠。\"",
+"line": 1345
+},
+{
+"idx": 11,
+"type": "STRING",
+"val": "可压缩候选（真实尺寸）：",
+"raw": "\"可压缩候选（真实尺寸）：\"",
+"line": 1347
+},
+{
+"idx": 12,
+"type": "STRING",
+"val": "可用 tokenless_compress_memory(memoryIds, summary) 生成摘要块，或 tokenless_context_status 查看详情。",
+"raw": "\"可用 tokenless_compress_memory(memoryIds, summary) 生成摘要块，或 tokenless_context_status 查看详情。\"",
+"line": 1350
+},
+{
+"idx": 13,
+"type": "STRING",
+"val": "当前无可折叠候选。",
+"raw": "\"当前无可折叠候选。\"",
+"line": 1354
+},
+{
+"idx": 14,
+"type": "FSTRING_MIDDLE",
+"val": "本会话近期折叠块 ",
+"raw": "本会话近期折叠块 ",
+"line": 1396
+},
+{
+"idx": 15,
+"type": "FSTRING_MIDDLE",
+"val": "。缺少细节时用 tokenless_expand_memory 按编号和 query 定位。",
+"raw": "。缺少细节时用 tokenless_expand_memory 按编号和 query 定位。",
+"line": 1396
+},
+{
+"idx": 16,
+"type": "STRING",
+"val": "(?:禁止|不要|无需|不许|不必|不)(?:自动)?(?:回查|查找|补回|检索|取回)|仅(?:使用|根据)可见|",
+"raw": "r\"(?:禁止|不要|无需|不许|不必|不)(?:自动)?(?:回查|查找|补回|检索|取回)|仅(?:使用|根据)可见|\"",
+"line": 1558
+},
+{
+"idx": 17,
+"type": "STRING",
+"val": "[“「\"\\x60]([^”」\"\\x60\\r\\n]{3,80})[”」\"\\x60]",
+"raw": "r'[“「\"\\x60]([^”」\"\\x60\\r\\n]{3,80})[”」\"\\x60]'",
+"line": 1562
+},
+{
+"idx": 18,
+"type": "STRING",
+"val": "【摘录结束】",
+"raw": "\"【摘录结束】\"",
+"line": 1576
+},
+{
+"idx": 19,
+"type": "STRING",
+"val": "上下文状态保存失败。本条未发送，请执行 /compact 后重试。",
+"raw": "\"上下文状态保存失败。本条未发送，请执行 /compact 后重试。\"",
+"line": 1616
+},
+{
+"idx": 20,
+"type": "STRING",
+"val": "接续状态保存失败。本条未发送，请重试。",
+"raw": "\"接续状态保存失败。本条未发送，请重试。\"",
+"line": 1629
+},
+{
+"idx": 21,
+"type": "STRING",
+"val": "接续摘录会超出保护线。本条未发送，请先执行 /compact。",
+"raw": "\"接续摘录会超出保护线。本条未发送，请先执行 /compact。\"",
+"line": 1637
+},
+{
+"idx": 22,
+"type": "STRING",
+"val": "上下文状态保存失败。本条未发送，请重试。",
+"raw": "\"上下文状态保存失败。本条未发送，请重试。\"",
+"line": 1652
+},
+{
+"idx": 23,
+"type": "STRING",
+"val": " 如需缩短后续上下文，可在同一项目的新会话首条输入“接续上次”。",
+"raw": "\" 如需缩短后续上下文，可在同一项目的新会话首条输入“接续上次”。\"",
+"line": 1681
+},
+{
+"idx": 24,
+"type": "STRING",
+"val": "上下文状态不可读。本条未发送，请执行 /compact 后重试。",
+"raw": "\"上下文状态不可读。本条未发送，请执行 /compact 后重试。\"",
+"line": 1685
+},
+{
+"idx": 25,
+"type": "FSTRING_MIDDLE",
+"val": "【Tokenless】活跃上下文目标预算 ",
+"raw": "【Tokenless】活跃上下文目标预算 ",
+"line": 1732
+},
+{
+"idx": 26,
+"type": "STRING",
+"val": "按需读行。摘录够用就不展开；缺项用 tokenless_expand_memory(memoryId=块编号,query=关键词,maxChars=400)，按 nextOffset 续取。",
+"raw": "'按需读行。摘录够用就不展开；缺项用 tokenless_expand_memory(memoryId=块编号,query=关键词,maxChars=400)，按 nextOffset 续取。'",
+"line": 1735
+},
+{
+"idx": 27,
+"type": "FSTRING_MIDDLE",
+"val": "保留未完成目标、决策、关键路径及仍需取回的工具输出编号 ",
+"raw": "保留未完成目标、决策、关键路径及仍需取回的工具输出编号 ",
+"line": 1782
+},
+{
+"idx": 28,
+"type": "FSTRING_MIDDLE",
+"val": "。",
+"raw": "。",
+"line": 1782
+}
+]

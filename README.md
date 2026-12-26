@@ -50,6 +50,16 @@ python scripts/build_release.py
 
 Скрипт читает версию из `.qoder-plugin/plugin.json` и создаёт `release/qoder-tokenless-win-ru-<version>.zip` с манифестом в корне архива — этот файл можно загружать в Qoder Marketplace или устанавливать через Import.
 
+## Обновление при выходе новой версии оригинала
+
+Словари локализации и драйвер применения лежат в [`scripts/localize/`](scripts/localize/), пошаговый чек-лист — в [UPSTREAM.md](UPSTREAM.md). Кратко:
+
+```powershell
+python -X utf8 scripts/localize/apply_ru.py C:\temp\tokenless-upstream-new
+python -X utf8 scripts/validate_plugin.py
+python -X utf8 scripts/build_release.py
+```
+
 ## Конфигурация и данные
 
 Настройки хранятся в `~/.tokenless/config.json` и меняются во вкладке настроек панели Tokenless. Статистика, архив и память остаются в локальных файлах данных; пароли и другие чувствительные значения в выводе инструментов заменяются обратимыми плейсхолдерами `{{REDACT_...}}`.

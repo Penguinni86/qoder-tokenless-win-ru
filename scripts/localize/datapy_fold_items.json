@@ -1,0 +1,51 @@
+[
+{
+"idx": 0,
+"type": "STRING",
+"val": "refused|unreachable|segmentation fault|warning|warn)\\b|错误|失败|异常|警告|超时|拒绝|未找到",
+"raw": "r\"refused|unreachable|segmentation fault|warning|warn)\\b|错误|失败|异常|警告|超时|拒绝|未找到\"",
+"line": 29
+},
+{
+"idx": 1,
+"type": "STRING",
+"val": "fixed|fix:|must|should)\\b|结论|决定|原因|根因|修复|方案|必须|应该",
+"raw": "r\"fixed|fix:|must|should)\\b|结论|决定|原因|根因|修复|方案|必须|应该\"",
+"line": 40
+},
+{
+"idx": 2,
+"type": "STRING",
+"val": "(?i)\\bwarn(?:ing)?\\b|警告",
+"raw": "r'(?i)\\bwarn(?:ing)?\\b|警告'",
+"line": 87
+},
+{
+"idx": 3,
+"type": "FSTRING_MIDDLE",
+"val": " | 摘录，缺项用 tokenless_expand_memory(memoryId,query)]\\n",
+"raw": " | 摘录，缺项用 tokenless_expand_memory(memoryId,query)]\\n",
+"line": 227
+},
+{
+"idx": 4,
+"type": "FSTRING_MIDDLE",
+"val": " | 按需 tokenless_expand_memory]",
+"raw": " | 按需 tokenless_expand_memory]",
+"line": 398
+},
+{
+"idx": 5,
+"type": "STRING",
+"val": "保护线，按需 tokenless_expand_memory(memoryId,query)",
+"raw": "\"保护线，按需 tokenless_expand_memory(memoryId,query)\"",
+"line": 417
+},
+{
+"idx": 6,
+"type": "STRING",
+"val": "取回",
+"raw": "\"取回\"",
+"line": 418
+}
+]

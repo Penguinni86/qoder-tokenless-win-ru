@@ -1,0 +1,22 @@
+[
+ {
+  "idx": 0,
+  "count": 1,
+  "raw": "Qoder Worker 入口缺失或重复，停止加载保护副本。"
+ },
+ {
+  "idx": 1,
+  "count": 1,
+  "raw": "不支持的 Qoder Worker SHA256 "
+ },
+ {
+  "idx": 2,
+  "count": 1,
+  "raw": "__tokenless.stop(\"上游拒绝了请求长度，已停止自动压缩重试\");"
+ },
+ {
+  "idx": 3,
+  "count": 1,
+  "raw": "Tokenless 离线词表校验失败"
+ }
+]
