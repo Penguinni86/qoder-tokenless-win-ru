@@ -1,0 +1,20 @@
+{
+  "name": "qoder-tokenless-win-ru",
+  "displayName": "Tokenless (Windows) RU",
+  "version": "0.1.0",
+  "description": "Русская сборка Tokenless для Qoder на Windows (на основе 0.0.11): адаптивное свёртывание вывода Bash, Read и Grep через acp-kernel, локальная память, обратимое маскирование, переписывание команд, скользящие CLI-сессии и панель статистики.",
+  "author": {
+    "name": "Tokenless Qoder Plugin (RU fork)"
+  },
+  "homepage": "https://github.com/Penguinni86/qoder-tokenless-win-ru",
+  "license": "Apache-2.0",
+  "keywords": [
+    "qoder-plugin",
+    "tokenless",
+    "context-optimization",
+    "context-fold",
+    "mcp-app",
+    "russian",
+    "localization"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "tokenless": {
+      "command": "node",
+      "args": ["${QODER_PLUGIN_ROOT}/mcp/server.mjs"],
+      "env": {
+        "TOKENLESS_DATA_DIR": "${TOKENLESS_DATA_DIR:-}",
+        "TOKENLESS_STATS_DB": "${TOKENLESS_STATS_DB:-}",
+        "TOKENLESS_STASH_DB": "${TOKENLESS_STASH_DB:-}",
+        "TOKENLESS_COMPRESSION_ENABLED": "${TOKENLESS_COMPRESSION_ENABLED:-}",
+        "TOKENLESS_STATS_ENABLED": "${TOKENLESS_STATS_ENABLED:-}",
+        "TOKENLESS_PYTHON": "${TOKENLESS_PYTHON:-}",
+        "TOKENLESS_BILI_URL": "${TOKENLESS_BILI_URL:-}"
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru" data-version="__PLUGIN_VERSION__">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tokenless</title>
+  <style>/* dashboard.css */</style>
+</head>
+<body>
+  <!-- icons.svg -->
+  <header>
+    <div class="wrap bar">
+      <h1><svg class="brand" aria-hidden="true"><use href="#i-Layers"/></svg>Tokenless</h1>
+      <button id="health" data-act="diagnose" title="Состояние и диагностика"><i class="dot"></i>Подключение</button>
+      <span id="sync" class="meta"></span>
+      <div id="units" class="segment" role="group" aria-label="Единицы отображения">
+        <button data-unit="tokens" aria-pressed="true">Tokens</button>
+        <button data-unit="credits" aria-pressed="false">Credits</button>
+      </div>
+      <div id="period" class="segment" role="group" aria-label="Период статистики">
+        <button data-window="today" aria-pressed="true">Сегодня</button>
+        <button data-window="7d" aria-pressed="false">За 7 дней</button>
+        <button data-window="all" aria-pressed="false">С установки</button>
+      </div>
+      <button class="icon" id="refresh" data-act="refresh" aria-label="Обновить" title="Обновить"><svg><use href="#i-RefreshCw"/></svg></button>
+      <div class="dropdown">
+        <button class="icon" id="more" data-act="more" aria-expanded="false" aria-controls="menu" aria-label="Дополнительные действия" title="Дополнительные действия"><svg><use href="#i-Ellipsis"/></svg></button>
+        <div id="menu" hidden>
+          <button data-act="report"><svg><use href="#i-Download"/></svg>Экспорт отчёта Markdown</button>
+          <button data-act="diagnose"><svg><use href="#i-Activity"/></svg>Состояние и диагностика</button>
+          <button data-act="cleanup"><svg><use href="#i-Trash2"/></svg>Очистить локальную статистику</button>
+        </div>
+      </div>
+    </div>
+    <div class="wrap"><nav role="tablist" aria-label="Разделы Tokenless" id="tabs"></nav></div>
+  </header>
+  <main class="wrap">
+    <div id="alert" role="alert" hidden></div>
+    <section id="totals" aria-label="Оценка вывода инструментов"></section>
+    <section id="panel" role="tabpanel" aria-labelledby="tab-overview" aria-busy="true" tabindex="0"></section>
+    <footer class="meta" hidden></footer>
+  </main>
+  <dialog id="modal" aria-labelledby="modal-title">
+    <div class="toolbar"><h2 id="modal-title"></h2><button class="icon" data-act="close" title="Закрыть" aria-label="Закрыть"><svg><use href="#i-X"/></svg></button></div>
+    <div id="modal-body"></div>
+  </dialog>
+  <div id="notice" role="status" hidden></div>
+  <script>/* dashboard.js */</script>
+</body>
+</html>
